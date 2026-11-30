@@ -179,13 +179,20 @@ function randomWord() {
 // 複習還不熟悉的單字
 function practiceUnfamiliarWords() {
     if (unfamiliarWords.length === 0) {
-        alert("目前沒有標記為「還不熟悉」的單字！");
+        document.getElementById("resultIcon").textContent = "🌸";
+        document.getElementById("resultTitle").textContent = "目前沒有不熟單字";
+        document.getElementById("resultWord").textContent = "";
+        document.getElementById("resultMessage").textContent =
+            "太棒了！目前沒有標記為「還不熟悉」的單字。";
+
+        document.getElementById("resultModal").classList.add("show");
         return;
     }
 
-    const randomWord = unfamiliarWords[
-        Math.floor(Math.random() * unfamiliarWords.length)
-    ];
+    const randomWord =
+        unfamiliarWords[
+            Math.floor(Math.random() * unfamiliarWords.length)
+        ];
 
     const index = practiceWords.findIndex(
         item => item.word === randomWord
