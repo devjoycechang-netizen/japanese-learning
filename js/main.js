@@ -3,7 +3,7 @@ function startKana() {
 }
 
 function startVocabulary() {
-    alert("單字功能準備中！");
+    window.location.href = "vocabulary.html";
 }
 
 function startGrammar() {

@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>單字翻牌練習｜日本語學習</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>🃏 單字翻牌練習</h1>
+        <p>透過翻牌記住日文單字！</p>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h2>單字記憶卡</h2>
+            <p>先看日文，想想中文意思，再翻開卡片確認答案。</p>
+        </section>
+
+        <section class="practice-section">
+
+            <div class="practice-card" id="practiceCard">
+                <div class="practice-front">
+                    <h2 id="practiceWord">こんにちは</h2>
+                    <p id="practiceRomaji">konnichiwa</p>
+                    <p>點擊下方按鈕查看答案</p>
+                </div>
+
+                <div class="practice-back">
+                    <h2 id="practiceMeaning">你好</h2>
+                    <p id="practiceExample">こんにちは。</p>
+                    <p id="practiceExampleMeaning">你好。</p>
+                </div>
+            </div>
+
+            <!-- 單字學習統計 -->
+            <div class="practice-stats">
+                <div class="stat-card">
+                    <span>📚</span>
+                    <strong id="totalWords">0</strong>
+                    <small>總單字數</small>
+                </div>
+
+                <div class="stat-card">
+                    <span>🌟</span>
+                    <strong id="familiarCount">0</strong>
+                    <small>已經會了</small>
+                </div>
+
+                <div class="stat-card">
+                    <span>🌸</span>
+                    <strong id="unfamiliarCount">0</strong>
+                    <small>還不熟悉</small>
+                </div>
+            </div>
+            
+            <div class="practice-actions">
+                <button onclick="flipCard()">翻開答案</button>
+                <button onclick="speakPracticeWord()">🔊 聽發音</button>
+            </div>
+
+            <div class="practice-navigation">
+                <button onclick="previousWord()">← 上一個</button>
+                <span id="practiceProgress">1 / 10</span>
+                <button onclick="nextWord()">下一個 →</button>
+            </div>
+            
+            <div class="practice-random">
+                <button onclick="randomWord()">🎲 隨機抽單字</button>
+                <button onclick="practiceUnfamiliarWords()">🌸 複習不熟單字</button>
+            </div>
+
+            <div class="practice-result">
+                <button onclick="markWord(false)">還不熟悉</button>
+                <button onclick="markWord(true)">我會了 ✓</button>
+            </div>
+
+            <!-- 練習結果提示視窗 -->
+            <div id="resultModal" class="result-modal">
+                <div class="result-modal-content">
+                    <div id="resultIcon" class="result-icon">🌸</div>
+                    <h2 id="resultTitle">太棒了！</h2>
+                    <p id="resultWord"></p>
+                    <p id="resultMessage"></p>
+                    <button onclick="closeResultModal()">繼續練習</button>
+                </div>
+            </div>
+
+
+        </section>
+
+        <div class="back-home">
+            <button onclick="location.href='vocabulary.html'">
+                ← 返回單字列表
+            </button>
+        </div>
+
+    </main>
+
+    <script src="js/vocabulary-practice.js"></script>
+
+</body>
+</html>

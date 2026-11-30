@@ -592,3 +592,312 @@ body {
 .back-home button:active {
     transform: translateY(0);
 }
+
+/* ===== 單字翻牌練習 ===== */
+
+.practice-section {
+    max-width: 600px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.practice-card {
+    position: relative;
+    width: 100%;
+    min-height: 280px;
+    margin: 25px auto;
+    perspective: 1000px;
+    cursor: pointer;
+}
+
+.practice-front,
+.practice-back {
+    position: absolute;
+    width: 100%;
+    min-height: 280px;
+    padding: 35px 20px;
+    box-sizing: border-box;
+    border-radius: 25px;
+    background: #fff8fa;
+    border: 2px solid #f2c6d1;
+    box-shadow: 0 8px 20px rgba(210, 130, 150, 0.15);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    transition: transform 0.6s;
+}
+
+.practice-front {
+    transform: rotateY(0deg);
+}
+
+.practice-back {
+    background: #fff0f4;
+    transform: rotateY(180deg);
+}
+
+.practice-card.flipped .practice-front {
+    transform: rotateY(-180deg);
+}
+
+.practice-card.flipped .practice-back {
+    transform: rotateY(0deg);
+}
+
+.practice-front h2 {
+    font-size: 42px;
+    color: #a66b7c;
+    margin: 10px;
+}
+
+.practice-romaji,
+#practiceRomaji {
+    font-size: 20px;
+    color: #b88998;
+}
+
+.practice-back h2 {
+    font-size: 32px;
+    color: #a66b7c;
+}
+
+.practice-back p {
+    color: #866b74;
+    font-size: 17px;
+}
+
+.practice-actions,
+.practice-navigation,
+.practice-result {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px auto;
+}
+
+.practice-actions button,
+.practice-navigation button,
+.practice-result button {
+    padding: 11px 22px;
+    border: 1px solid #e99caf;
+    border-radius: 25px;
+    background: #fff8fa;
+    color: #a66b7c;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.practice-actions button:hover,
+.practice-navigation button:hover,
+.practice-result button:hover {
+    background: #e99caf;
+    color: white;
+    transform: translateY(-2px);
+}
+
+#practiceProgress {
+    color: #a66b7c;
+    font-weight: 600;
+    min-width: 55px;
+}
+
+/* ===== 單字練習結果提示視窗 ===== */
+
+.result-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(80, 50, 60, 0.35);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.result-modal.show {
+    display: flex;
+    animation: modalFadeIn 0.25s ease;
+}
+
+.result-modal-content {
+    width: 100%;
+    max-width: 380px;
+    padding: 35px 25px;
+    box-sizing: border-box;
+    border-radius: 25px;
+    background: #fff8fa;
+    border: 2px solid #f2c6d1;
+    box-shadow: 0 12px 35px rgba(160, 100, 120, 0.2);
+    text-align: center;
+    animation: modalPopIn 0.3s ease;
+}
+
+.result-icon {
+    font-size: 48px;
+    margin-bottom: 12px;
+}
+
+.result-modal-content h2 {
+    color: #a66b7c;
+    font-size: 25px;
+    margin: 10px 0;
+}
+
+#resultWord {
+    color: #b77d8e;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 18px 0 8px;
+}
+
+#resultMessage {
+    color: #866b74;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.result-modal-content button {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px;
+    background: #e99caf;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.result-modal-content button:hover {
+    background: #d98299;
+    transform: translateY(-2px);
+}
+
+@keyframes modalFadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes modalPopIn {
+    from {
+        opacity: 0;
+        transform: scale(0.85);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* ===== 單字學習統計 ===== */
+
+.practice-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 25px auto;
+}
+
+.stat-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 18px 10px;
+    background: #fff8fa;
+    border: 1px solid #f2c6d1;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(210, 130, 150, 0.1);
+}
+
+.stat-card span {
+    font-size: 25px;
+}
+
+.stat-card strong {
+    margin: 8px 0;
+    color: #a66b7c;
+    font-size: 26px;
+}
+
+.stat-card small {
+    color: #987b84;
+}
+
+@media (max-width: 480px) {
+    .practice-stats {
+        gap: 8px;
+    }
+
+    .stat-card {
+        padding: 14px 5px;
+    }
+
+    .stat-card small {
+        font-size: 12px;
+    }
+}
+
+/* ===== 隨機抽單字按鈕 ===== */
+
+.practice-random {
+    margin: 20px auto;
+    text-align: center;
+}
+
+.practice-random button {
+    padding: 12px 28px;
+    border: 2px solid #e9b5c2;
+    border-radius: 25px;
+    background: #fff0f4;
+    color: #a66b7c;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.practice-random button:hover {
+    background: #e99caf;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* ===== 單字翻牌練習入口 ===== */
+
+.practice-entry {
+    text-align: center;
+    margin: 30px auto;
+}
+
+.practice-entry button {
+    padding: 14px 32px;
+    border: none;
+    border-radius: 30px;
+    background: #e9a6b5;
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 5px 12px rgba(180, 120, 140, 0.2);
+    transition: all 0.2s ease;
+}
+
+.practice-entry button:hover {
+    background: #df8fa2;
+    transform: translateY(-2px);
+    box-shadow: 0 7px 15px rgba(180, 120, 140, 0.25);
+}
+
+.practice-entry button:active {
+    transform: translateY(0);
+}
