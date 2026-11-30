@@ -1,0 +1,28 @@
+
+[
+  {"character":"ガ","romaji":"ga","word":"ガッコウ","meaning":"學校"},
+  {"character":"ギ","romaji":"gi","word":"ギンコウ","meaning":"銀行"},
+  {"character":"グ","romaji":"gu","word":"グンタイ","meaning":"軍隊"},
+  {"character":"ゲ","romaji":"ge","word":"ゲンキ","meaning":"精神、健康"},
+  {"character":"ゴ","romaji":"go","word":"ゴハン","meaning":"飯"},
+  {"character":"ザ","romaji":"za","word":"ザッシ","meaning":"雜誌"},
+  {"character":"ジ","romaji":"ji","word":"ジカン","meaning":"時間"},
+  {"character":"ズ","romaji":"zu","word":"ズボン","meaning":"褲子"},
+  {"character":"ゼ","romaji":"ze","word":"ゼンブ","meaning":"全部"},
+  {"character":"ゾ","romaji":"zo","word":"ゾウ","meaning":"大象"},
+  {"character":"ダ","romaji":"da","word":"ダイガク","meaning":"大學"},
+  {"character":"ヂ","romaji":"ji","word":"チヂム","meaning":"縮短"},
+  {"character":"ヅ","romaji":"zu","word":"ツヅク","meaning":"繼續"},
+  {"character":"デ","romaji":"de","word":"デンワ","meaning":"電話"},
+  {"character":"ド","romaji":"do","word":"ドア","meaning":"門"},
+  {"character":"バ","romaji":"ba","word":"バナナ","meaning":"香蕉"},
+  {"character":"ビ","romaji":"bi","word":"ビョウイン","meaning":"醫院"},
+  {"character":"ブ","romaji":"bu","word":"ブタ","meaning":"豬"},
+  {"character":"ベ","romaji":"be","word":"ベントウ","meaning":"便當"},
+  {"character":"ボ","romaji":"bo","word":"ボウシ","meaning":"帽子"},
+  {"character":"パ","romaji":"pa","word":"パンダ","meaning":"熊貓"},
+  {"character":"ピ","romaji":"pi","word":"ピアノ","meaning":"鋼琴"},
+  {"character":"プ","romaji":"pu","word":"プール","meaning":"游泳池"},
+  {"character":"ペ","romaji":"pe","word":"ペン","meaning":"筆"},
+  {"character":"ポ","romaji":"po","word":"ポスト","meaning":"郵筒"}
+]

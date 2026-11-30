@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>日本語學習</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>🌸 日本語學習</h1>
+        <p>一起輕鬆學日文！</p>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h2>今日學習</h2>
+            <p>選擇你今天想學習的內容吧！</p>
+        </section>
+
+        <section class="menu">
+
+            <button onclick="startKana()">
+                <span>あ</span>
+                <strong>五十音</strong>
+                <small>學習平假名・片假名</small>
+            </button>
+            
+            <button onclick="startPronunciation()">
+                <span>🔊</span>
+                <strong>發音規則</strong>
+                <small>學習促音・長音</small>
+            </button>
+
+
+            <button onclick="startVocabulary()">
+                <span>📖</span>
+                <strong>單字</strong>
+                <small>學習日常單字</small>
+            </button>
+
+            <button onclick="startGrammar()">
+                <span>📝</span>
+                <strong>文法</strong>
+                <small>學習基礎文法</small>
+            </button>
+
+            <button onclick="startQuiz()">
+                <span>🎯</span>
+                <strong>測驗</strong>
+                <small>測試你的日文程度</small>
+            </button>
+
+        </section>
+
+        <section class="progress">
+            <h2>📊 學習進度</h2>
+
+            <div class="progress-item">
+                <p>五十音</p>
+
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 0%"></div>
+                </div>
+
+                <span>0%</span>
+            </div>
+
+            <div class="progress-item">
+                <p>單字</p>
+
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 0%"></div>
+                </div>
+
+                <span>0%</span>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>日文單字學習</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>📖 日文單字學習</h1>
+        <p>每天累積一點日文單字！</p>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h2>單字學習</h2>
+            <p>選擇分類，開始學習日常日文單字吧！</p>
+        </section>
+
+        <section class="vocabulary-section">
+
+            <div class="vocabulary-tabs">
+                <button class="active" onclick="switchVocabulary('all')">
+                    全部
+                </button>
+
+                <button onclick="switchVocabulary('greeting')">
+                    日常問候
+                </button>
+
+                <button onclick="switchVocabulary('food')">
+                    食物
+                </button>
+            </div>
+
+            <div id="vocabularyContainer">
+                載入單字中...
+            </div>
+
+        </section>
+
+        <div class="back-home">
+            <button onclick="location.href='index.html'">
+                ← 回到首頁
+            </button>
+        </div>
+
+    </main>
+
+    <script src="js/vocabulary.js"></script>
+
+</body>
+</html>

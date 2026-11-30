@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>日文發音規則</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🌸 日文發音規則</h1>
+        <p>掌握日文發音的小技巧</p>
+    </header>
+
+    <main>
+        <section class="kana-section">
+            <h2>發音規則</h2>
+
+            <div class="pronunciation-tabs">
+                <button class="active" onclick="switchPronunciation('sokuon')">
+                    促音
+                </button>
+
+                <button onclick="switchPronunciation('long-vowel')">
+                    長音
+                </button>
+            </div>
+
+            <div id="pronunciationContainer">
+                載入發音資料中...
+            </div>
+        </section>
+
+        <div class="back-home">
+            <button onclick="location.href='index.html'">
+                ← 回到首頁
+            </button>
+        </div>
+    </main>
+
+    <script src="js/pronunciation.js"></script>
+</body>
+</html>

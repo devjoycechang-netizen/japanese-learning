@@ -1,0 +1,77 @@
+
+[
+  {
+    "type": "sokuon",
+    "name": "促音（っ）",
+    "description": "促音會讓後面的子音短暫停頓，再發出後面的音。",
+    "examples": [
+      {
+        "word": "きって",
+        "romaji": "kitte",
+        "meaning": "郵票",
+        "note": "tt 的位置需要短暫停頓。"
+      },
+      {
+        "word": "がっこう",
+        "romaji": "gakkou",
+        "meaning": "學校",
+        "note": "kk 的位置需要短暫停頓。"
+      },
+      {
+        "word": "ざっし",
+        "romaji": "zasshi",
+        "meaning": "雜誌",
+        "note": "ss 的位置需要短暫停頓。"
+      },
+      {
+        "word": "きっぷ",
+        "romaji": "kippu",
+        "meaning": "車票",
+        "note": "pp 的位置需要短暫停頓。"
+      },
+      {
+        "word": "ちょっと",
+        "romaji": "chotto",
+        "meaning": "一下子、一點點",
+        "note": "tt 的位置需要短暫停頓。"
+      }
+    ]
+  },
+  {
+    "type": "long-vowel",
+    "name": "長音",
+    "description": "長音是將母音延長，日文的長音可能影響單字意思。",
+    "examples": [
+      {
+        "word": "おかあさん",
+        "romaji": "okaasan",
+        "meaning": "媽媽",
+        "note": "あ的音延長。"
+      },
+      {
+        "word": "おにいさん",
+        "romaji": "oniisan",
+        "meaning": "哥哥",
+        "note": "い的音延長。"
+      },
+      {
+        "word": "くうき",
+        "romaji": "kuuki",
+        "meaning": "空氣",
+        "note": "う的音延長。"
+      },
+      {
+        "word": "せんせい",
+        "romaji": "sensei",
+        "meaning": "老師",
+        "note": "え的音延長。"
+      },
+      {
+        "word": "コーヒー",
+        "romaji": "koohii",
+        "meaning": "咖啡",
+        "note": "片假名使用「ー」表示長音。"
+      }
+    ]
+  }
+]

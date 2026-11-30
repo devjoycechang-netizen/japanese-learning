@@ -1,0 +1,594 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family:
+        "Noto Sans TC",
+        "Microsoft JhengHei",
+        sans-serif;
+
+    background: #fff7fb;
+    color: #4a3f45;
+}
+
+.header {
+    text-align: center;
+    padding: 50px 20px 35px;
+
+    background: linear-gradient(
+        135deg,
+        #ffe4ef,
+        #fff4d9
+    );
+}
+
+.header h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 18px;
+    color: #7a6870;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 35px 20px;
+}
+
+.welcome {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.welcome h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.welcome p {
+    color: #7a6870;
+}
+
+.menu {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.menu button {
+    min-height: 180px;
+
+    border: 2px solid #f0d9e2;
+    border-radius: 20px;
+
+    background: white;
+
+    cursor: pointer;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    transition: 0.2s;
+}
+
+.menu button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(100, 70, 80, 0.12);
+}
+
+.menu button span {
+    font-size: 42px;
+}
+
+.menu button strong {
+    font-size: 22px;
+}
+
+.menu button small {
+    color: #8b7b82;
+}
+
+.progress {
+    margin-top: 35px;
+
+    background: white;
+
+    border: 2px solid #f0d9e2;
+
+    border-radius: 20px;
+
+    padding: 25px;
+}
+
+.progress h2 {
+    margin-bottom: 20px;
+}
+
+.progress-item {
+    margin-bottom: 20px;
+}
+
+.progress-item p {
+    margin-bottom: 8px;
+}
+
+.progress-bar {
+    height: 14px;
+
+    background: #f2e9ed;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+
+    background: #e8a8bd;
+
+    border-radius: 20px;
+}
+
+.progress-item span {
+    display: block;
+    margin-top: 5px;
+
+    font-size: 14px;
+    color: #8b7b82;
+}
+
+@media (max-width: 600px) {
+
+    .header h1 {
+        font-size: 32px;
+    }
+
+    .menu {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* 五十音頁面 */
+
+.back-button {
+    margin-bottom: 20px;
+}
+
+.back-button a {
+    text-decoration: none;
+    color: #a85d78;
+    font-weight: bold;
+}
+
+.kana-section {
+    background: white;
+    border: 2px solid #f0d9e2;
+    border-radius: 20px;
+    padding: 30px;
+}
+
+.kana-section h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.kana-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+}
+
+.kana-grid button {
+    min-height: 140px;
+
+    background: #fff8fb;
+
+    border: 2px solid #f0d9e2;
+    border-radius: 15px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.kana-grid button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(100, 70, 80, 0.12);
+}
+
+.kana-grid button span {
+    display: block;
+    font-size: 48px;
+    margin-bottom: 5px;
+}
+
+.kana-grid button small {
+    font-size: 16px;
+    color: #8b7b82;
+}
+
+.kana-info {
+    margin-top: 25px;
+
+    background: white;
+
+    border: 2px solid #f0d9e2;
+
+    border-radius: 20px;
+
+    padding: 30px;
+
+    text-align: center;
+}
+
+.kana-main {
+    margin-bottom: 10px;
+}
+
+.kana-main span {
+    font-size: 100px;
+}
+
+.kana-info h2 {
+    font-size: 28px;
+}
+
+.kana-info p {
+    margin-top: 8px;
+}
+
+#kanaWord {
+    font-size: 24px;
+}
+
+#kanaMeaning {
+    color: #8b7b82;
+}
+
+.speak-button {
+    margin-top: 20px;
+
+    padding: 12px 25px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: #e8a8bd;
+
+    color: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+}
+
+.speak-button:hover {
+    opacity: 0.85;
+}
+
+@media (max-width: 600px) {
+
+    .kana-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+.kana-section h3 {
+    margin-top: 35px;
+    margin-bottom: 15px;
+
+    font-size: 20px;
+    color: #a85d78;
+
+    border-bottom: 2px solid #f0d9e2;
+
+    padding-bottom: 8px;
+}
+
+.kana-section h3:first-of-type {
+    margin-top: 10px;
+}
+
+.empty-kana {
+    visibility: hidden;
+}
+
+.kana-single {
+    grid-template-columns: repeat(5, 1fr);
+}
+
+
+/* 平假名 / 片假名切換按鈕 */
+.kana-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 24px 0;
+}
+
+.kana-tabs button {
+    min-width: 130px;
+    padding: 12px 28px;
+    border: 2px solid #f2cbd5;
+    border-radius: 30px;
+    background: #fff8fa;
+    color: #a66b7c;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.kana-tabs button:hover {
+    background: #fce6ed;
+    transform: translateY(-2px);
+}
+
+/* 目前選取的按鈕 */
+.kana-tabs button.active {
+    background: #e99caf;
+    border-color: #e99caf;
+    color: white;
+    box-shadow: 0 4px 10px rgba(210, 130, 150, 0.2);
+}
+
+.kana-category {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 10px 0 25px;
+}
+
+.kana-category button {
+    padding: 9px 20px;
+    border: 1px solid #f2cbd5;
+    border-radius: 20px;
+    background: #fff8fa;
+    color: #a66b7c;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.kana-category button:hover {
+    background: #fce6ed;
+}
+
+.kana-category button.category-active {
+    background: #e99caf;
+    color: white;
+    border-color: #e99caf;
+}
+
+
+/* 發音規則分類按鈕 */
+.pronunciation-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 24px 0;
+}
+
+.pronunciation-tabs button {
+    min-width: 130px;
+    padding: 12px 28px;
+    border: 2px solid #f2cbd5;
+    border-radius: 30px;
+    background: #fff8fa;
+    color: #a66b7c;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.pronunciation-tabs button:hover {
+    background: #fce6ed;
+    transform: translateY(-2px);
+}
+
+.pronunciation-tabs button.active {
+    background: #e99caf;
+    border-color: #e99caf;
+    color: white;
+    box-shadow: 0 4px 10px rgba(210, 130, 150, 0.2);
+}
+
+/* 發音規則單字卡片 */
+.pronunciation-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.pronunciation-card {
+    padding: 22px;
+    border: 1px solid #f2dce2;
+    border-radius: 18px;
+    background: #fff8fa;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(210, 130, 150, 0.08);
+    transition: transform 0.2s ease;
+}
+
+.pronunciation-card:hover {
+    transform: translateY(-4px);
+}
+
+.pronunciation-card h2 {
+    margin: 0 0 15px;
+    color: #a66b7c;
+    font-size: 36px;
+}
+
+.pronunciation-card p {
+    margin: 9px 0;
+    color: #765d65;
+    font-size: 15px;
+}
+
+.pronunciation-card button {
+    margin-top: 12px;
+    padding: 9px 20px;
+    border: none;
+    border-radius: 20px;
+    background: #e99caf;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.pronunciation-card button:hover {
+    background: #d77f96;
+}
+
+/* 單字分類按鈕 */
+.vocabulary-tabs {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 24px 0;
+}
+
+.vocabulary-tabs button {
+    min-width: 110px;
+    padding: 12px 24px;
+    border: 2px solid #f2cbd5;
+    border-radius: 30px;
+    background: #fff8fa;
+    color: #a66b7c;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.vocabulary-tabs button:hover {
+    background: #fce6ed;
+    transform: translateY(-2px);
+}
+
+.vocabulary-tabs button.active {
+    background: #e99caf;
+    border-color: #e99caf;
+    color: white;
+    box-shadow: 0 4px 10px rgba(210, 130, 150, 0.2);
+}
+
+/* 單字卡片排列 */
+.vocabulary-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+/* 單字卡片 */
+.vocabulary-card {
+    padding: 24px;
+    border: 1px solid #f2dce2;
+    border-radius: 20px;
+    background: #fff8fa;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(210, 130, 150, 0.08);
+    transition: transform 0.2s ease;
+}
+
+.vocabulary-card:hover {
+    transform: translateY(-4px);
+}
+
+.vocabulary-card h2 {
+    margin: 0 0 8px;
+    color: #a66b7c;
+    font-size: 34px;
+}
+
+.vocabulary-card h3 {
+    margin: 12px 0;
+    color: #765d65;
+    font-size: 19px;
+}
+
+.vocabulary-romaji {
+    color: #bd8796;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+.vocabulary-example {
+    margin-top: 18px;
+    padding: 12px;
+    border-radius: 12px;
+    background: white;
+}
+
+.vocabulary-example p {
+    margin: 6px 0;
+    color: #765d65;
+    font-size: 14px;
+}
+
+.vocabulary-card button {
+    margin-top: 16px;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 20px;
+    background: #e99caf;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.vocabulary-card button:hover {
+    background: #d77f96;
+}
+
+/* 返回首頁按鈕區域 */
+.back-home {
+    display: flex;
+    justify-content: center;
+    margin: 35px auto;
+}
+
+/* 返回首頁按鈕 */
+.back-home button {
+    padding: 12px 30px;
+    border: 2px solid #e99caf;
+    border-radius: 30px;
+    background: #fff8fa;
+    color: #a66b7c;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(210, 130, 150, 0.12);
+    transition: all 0.25s ease;
+}
+
+.back-home button:hover {
+    background: #e99caf;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(210, 130, 150, 0.25);
+}
+
+.back-home button:active {
+    transform: translateY(0);
+}

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>五十音 - 日本語學習</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>🌸 五十音</h1>
+        <p>從平假名開始學習日文</p>
+    </header>
+
+    <main class="container">
+
+        <div class="back-button">
+            <a href="index.html">← 回首頁</a>
+        </div>
+
+        <section class="kana-section">
+            <h2>五十音</h2>
+
+            <div class="kana-tabs">
+                <button onclick="switchKana('hiragana')" class="active">平假名</button>
+                <button onclick="switchKana('katakana')">片假名</button>
+            </div>
+
+            <div class="kana-category">
+                <button onclick="switchCategory('basic')" class="category-active">基本假名</button>
+                <button onclick="switchCategory('dakuten')">濁音／半濁音</button>
+                <button onclick="switchCategory('youon')">拗音</button>
+            </div>
+
+            <div id="kanaContainer">
+                載入五十音中...
+            </div>
+        </section>  
+
+        <section class="kana-info" id="kanaInfo">
+
+            <div class="kana-main">
+                <span id="kanaCharacter">あ</span>
+            </div>
+
+            <h2 id="kanaRomaji">a</h2>
+
+            <p id="kanaWord">あめ</p>
+
+            <p id="kanaMeaning">雨</p>
+
+            <button class="speak-button" onclick="speakKana()">
+                🔊 聽發音
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="js/kana.js"></script>
+
+</body>
+
+</html>

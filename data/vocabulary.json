@@ -1,0 +1,93 @@
+
+[
+  {
+    "category": "greeting",
+    "categoryName": "日常問候",
+    "word": "こんにちは",
+    "romaji": "konnichiwa",
+    "meaning": "你好",
+    "example": "こんにちは、田中さん。",
+    "exampleMeaning": "你好，田中先生。"
+  },
+  {
+    "category": "greeting",
+    "categoryName": "日常問候",
+    "word": "おはよう",
+    "romaji": "ohayou",
+    "meaning": "早安",
+    "example": "おはようございます。",
+    "exampleMeaning": "早安。"
+  },
+  {
+    "category": "greeting",
+    "categoryName": "日常問候",
+    "word": "こんばんは",
+    "romaji": "konbanwa",
+    "meaning": "晚上好",
+    "example": "こんばんは、元気ですか。",
+    "exampleMeaning": "晚上好，你好嗎？"
+  },
+  {
+    "category": "greeting",
+    "categoryName": "日常問候",
+    "word": "ありがとう",
+    "romaji": "arigatou",
+    "meaning": "謝謝",
+    "example": "ありがとうございます。",
+    "exampleMeaning": "非常感謝。"
+  },
+  {
+    "category": "greeting",
+    "categoryName": "日常問候",
+    "word": "すみません",
+    "romaji": "sumimasen",
+    "meaning": "不好意思、對不起",
+    "example": "すみません、駅はどこですか。",
+    "exampleMeaning": "不好意思，車站在哪裡？"
+  },
+  {
+    "category": "food",
+    "categoryName": "食物",
+    "word": "りんご",
+    "romaji": "ringo",
+    "meaning": "蘋果",
+    "example": "りんごを食べます。",
+    "exampleMeaning": "吃蘋果。"
+  },
+  {
+    "category": "food",
+    "categoryName": "食物",
+    "word": "みず",
+    "romaji": "mizu",
+    "meaning": "水",
+    "example": "みずを飲みます。",
+    "exampleMeaning": "喝水。"
+  },
+  {
+    "category": "food",
+    "categoryName": "食物",
+    "word": "ごはん",
+    "romaji": "gohan",
+    "meaning": "飯、米飯",
+    "example": "ごはんを食べます。",
+    "exampleMeaning": "吃飯。"
+  },
+  {
+    "category": "food",
+    "categoryName": "食物",
+    "word": "たまご",
+    "romaji": "tamago",
+    "meaning": "雞蛋",
+    "example": "たまごを買います。",
+    "exampleMeaning": "買雞蛋。"
+  },
+  {
+    "category": "food",
+    "categoryName": "食物",
+    "word": "コーヒー",
+    "romaji": "koohii",
+    "meaning": "咖啡",
+    "example": "コーヒーを飲みます。",
+    "exampleMeaning": "喝咖啡。"
+  }
+]

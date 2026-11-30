@@ -1,0 +1,278 @@
+[
+    {
+        "character": "あ",
+        "romaji": "a",
+        "word": "あめ",
+        "meaning": "雨"
+    },
+    {
+        "character": "い",
+        "romaji": "i",
+        "word": "いぬ",
+        "meaning": "狗"
+    },
+    {
+        "character": "う",
+        "romaji": "u",
+        "word": "うみ",
+        "meaning": "海"
+    },
+    {
+        "character": "え",
+        "romaji": "e",
+        "word": "えき",
+        "meaning": "車站"
+    },
+    {
+        "character": "お",
+        "romaji": "o",
+        "word": "おちゃ",
+        "meaning": "茶"
+    },
+    {
+        "character": "か",
+        "romaji": "ka",
+        "word": "かさ",
+        "meaning": "傘"
+    },
+    {
+        "character": "き",
+        "romaji": "ki",
+        "word": "き",
+        "meaning": "樹"
+    },
+    {
+        "character": "く",
+        "romaji": "ku",
+        "word": "くるま",
+        "meaning": "車"
+    },
+    {
+        "character": "け",
+        "romaji": "ke",
+        "word": "けさ",
+        "meaning": "今天早上"
+    },
+    {
+        "character": "こ",
+        "romaji": "ko",
+        "word": "こえ",
+        "meaning": "聲音"
+    },
+    {
+        "character": "さ",
+        "romaji": "sa",
+        "word": "さかな",
+        "meaning": "魚"
+    },
+    {
+        "character": "し",
+        "romaji": "shi",
+        "word": "しお",
+        "meaning": "鹽"
+    },
+    {
+        "character": "す",
+        "romaji": "su",
+        "word": "すし",
+        "meaning": "壽司"
+    },
+    {
+        "character": "せ",
+        "romaji": "se",
+        "word": "せんせい",
+        "meaning": "老師"
+    },
+    {
+        "character": "そ",
+        "romaji": "so",
+        "word": "そら",
+        "meaning": "天空"
+    },
+    {
+        "character": "た",
+        "romaji": "ta",
+        "word": "たまご",
+        "meaning": "雞蛋"
+    },
+    {
+        "character": "ち",
+        "romaji": "chi",
+        "word": "ちず",
+        "meaning": "地圖"
+    },
+    {
+        "character": "つ",
+        "romaji": "tsu",
+        "word": "つき",
+        "meaning": "月亮"
+    },
+    {
+        "character": "て",
+        "romaji": "te",
+        "word": "て",
+        "meaning": "手"
+    },
+    {
+        "character": "と",
+        "romaji": "to",
+        "word": "とけい",
+        "meaning": "時鐘"
+    },
+    {
+        "character": "な",
+        "romaji": "na",
+        "word": "なまえ",
+        "meaning": "名字"
+    },
+    {
+        "character": "に",
+        "romaji": "ni",
+        "word": "にく",
+        "meaning": "肉"
+    },
+    {
+        "character": "ぬ",
+        "romaji": "nu",
+        "word": "ぬの",
+        "meaning": "布"
+    },
+    {
+        "character": "ね",
+        "romaji": "ne",
+        "word": "ねこ",
+        "meaning": "貓"
+    },
+    {
+        "character": "の",
+        "romaji": "no",
+        "word": "のみもの",
+        "meaning": "飲料"
+    },
+    {
+        "character": "は",
+        "romaji": "ha",
+        "word": "はな",
+        "meaning": "花"
+    },
+    {
+        "character": "ひ",
+        "romaji": "hi",
+        "word": "ひる",
+        "meaning": "中午"
+    },
+    {
+        "character": "ふ",
+        "romaji": "fu",
+        "word": "ふね",
+        "meaning": "船"
+    },
+    {
+        "character": "へ",
+        "romaji": "he",
+        "word": "へや",
+        "meaning": "房間"
+    },
+    {
+        "character": "ほ",
+        "romaji": "ho",
+        "word": "ほし",
+        "meaning": "星星"
+    },
+    {
+        "character": "ま",
+        "romaji": "ma",
+        "word": "まど",
+        "meaning": "窗戶"
+    },
+    {
+        "character": "み",
+        "romaji": "mi",
+        "word": "みず",
+        "meaning": "水"
+    },
+    {
+        "character": "む",
+        "romaji": "mu",
+        "word": "むし",
+        "meaning": "蟲"
+    },
+    {
+        "character": "め",
+        "romaji": "me",
+        "word": "め",
+        "meaning": "眼睛"
+    },
+    {
+        "character": "も",
+        "romaji": "mo",
+        "word": "もも",
+        "meaning": "桃子"
+    },
+    {
+        "character": "や",
+        "romaji": "ya",
+        "word": "やま",
+        "meaning": "山"
+    },
+    {
+        "character": "ゆ",
+        "romaji": "yu",
+        "word": "ゆき",
+        "meaning": "雪"
+    },
+    {
+        "character": "よ",
+        "romaji": "yo",
+        "word": "よる",
+        "meaning": "晚上"
+    },
+    {
+        "character": "ら",
+        "romaji": "ra",
+        "word": "らく",
+        "meaning": "輕鬆"
+    },
+    {
+        "character": "り",
+        "romaji": "ri",
+        "word": "りんご",
+        "meaning": "蘋果"
+    },
+    {
+        "character": "る",
+        "romaji": "ru",
+        "word": "るす",
+        "meaning": "不在家"
+    },
+    {
+        "character": "れ",
+        "romaji": "re",
+        "word": "れいぞうこ",
+        "meaning": "冰箱"
+    },
+    {
+        "character": "ろ",
+        "romaji": "ro",
+        "word": "ろく",
+        "meaning": "六"
+    },
+    {
+        "character": "わ",
+        "romaji": "wa",
+        "word": "わたし",
+        "meaning": "我"
+    },
+    {
+        "character": "を",
+        "romaji": "wo",
+        "word": "を",
+        "meaning": "助詞"
+    },
+    {
+        "character": "ん",
+        "romaji": "n",
+        "word": "ほん",
+        "meaning": "書"
+    }
+]
