@@ -189,16 +189,18 @@ function displayKana() {
     });
 }
 
-// 顯示單一假名資訊
-function showKana(character, romaji, word, meaning) {
-    document.getElementById("kanaCharacter").textContent = character;
-    document.getElementById("kanaRomaji").textContent = romaji;
-    document.getElementById("kanaWord").textContent = word;
-    document.getElementById("kanaMeaning").textContent = meaning;
-}
+// // 顯示單一假名資訊
+// function showKana(character, romaji, word, meaning) {
+//     document.getElementById("kanaCharacter").textContent = character;
+//     document.getElementById("kanaRomaji").textContent = romaji;
+//     document.getElementById("kanaWord").textContent = word;
+//     document.getElementById("kanaMeaning").textContent = meaning;
+// }
 
 // 播放日文發音
 function speakKana(character) {
+    // console.log("目前播放的假名：", character);
+
     const speech = new SpeechSynthesisUtterance(character);
     speech.lang = "ja-JP";
     speech.rate = 0.8;
