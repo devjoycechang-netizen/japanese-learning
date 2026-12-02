@@ -198,9 +198,7 @@ function showKana(character, romaji, word, meaning) {
 }
 
 // 播放日文發音
-function speakKana() {
-    const character = document.getElementById("kanaCharacter").textContent;
-
+function speakKana(character) {
     const speech = new SpeechSynthesisUtterance(character);
     speech.lang = "ja-JP";
     speech.rate = 0.8;
