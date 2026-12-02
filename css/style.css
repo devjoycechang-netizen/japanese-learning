@@ -901,3 +901,82 @@ body {
 .practice-entry button:active {
     transform: translateY(0);
 }
+
+/* ===== 五十音精簡卡片 ===== */
+
+.kana-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+    gap: 12px;
+}
+
+.kana-card {
+    min-height: 85px;
+    padding: 8px 5px;
+    border: 1px solid #f0dce2;
+    border-radius: 12px;
+    background: #fffafb;
+    color: #66515a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.kana-card:hover {
+    background: #fff0f4;
+    transform: translateY(-2px);
+}
+
+.kana-card .kana-character {
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.kana-card .kana-romaji {
+    color: #b58b99;
+    font-size: 11px;
+}
+
+.kana-card.selected {
+    background: #fff0f4;
+    border: 1px solid #e8a9bb;
+    min-height: 110px;
+}
+
+.kana-details {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 1px;
+    margin-top: 3px;
+    padding-top: 4px;
+    border-top: 1px solid #f0dce2;
+    width: 100%;
+}
+
+.kana-card.selected .kana-details {
+    display: flex;
+}
+
+.kana-details span {
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.kana-details small {
+    color: #9b7d87;
+    font-size: 10px;
+}
+
+.kana-card .kana-details span {
+    font-size: 15px !important;
+    font-weight: 600;
+}
+
+.kana-card .kana-details small {
+    font-size: 13px !important;
+}

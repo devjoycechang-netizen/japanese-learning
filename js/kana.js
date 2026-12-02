@@ -147,7 +147,7 @@ function displayKana() {
             ? group.hira
             : group.kata;
 
-        // 拗音每個字是兩個假名組成，因此每次取兩個字元
+        // 拗音每個字是兩個假名組成
         const characterLength = currentCategory === "youon" ? 2 : 1;
 
         for (let i = 0; i < characters.length; i += characterLength) {
@@ -159,18 +159,27 @@ function displayKana() {
 
             const button = document.createElement("button");
 
+            button.className = "kana-card";
+
             button.innerHTML = `
-                <span>${kana.character}</span>
-                <small>${kana.romaji}</small>
+                <span class="kana-character">${kana.character}</span>
+                <small class="kana-romaji">${kana.romaji}</small>
+
+                <div class="kana-details">
+                    <span>${kana.word}</span>
+                    <small>${kana.meaning}</small>
+                </div>
             `;
 
+            // 點擊假名直接播放
             button.addEventListener("click", () => {
-                showKana(
-                    kana.character,
-                    kana.romaji,
-                    kana.word,
-                    kana.meaning
-                );
+                document.querySelectorAll(".kana-card").forEach(card => {
+                    card.classList.remove("selected");
+                });
+
+                button.classList.add("selected");
+
+                speakKana(kana.character);
             });
 
             grid.appendChild(button);
