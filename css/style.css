@@ -980,3 +980,322 @@ body {
 .kana-card .kana-details small {
     font-size: 13px !important;
 }
+
+/* ===== 五十音練習 ===== */
+
+.practice-question {
+    text-align: center;
+    margin: 30px auto;
+}
+
+.practice-question p {
+    color: #8f707b;
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+#questionKana {
+    font-size: 72px;
+    font-weight: 600;
+    color: #66515a;
+    margin: 10px 0 30px;
+}
+
+.answer-options {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(120px, 200px));
+    justify-content: center;
+    gap: 15px;
+    margin: 20px auto;
+}
+
+.answer-options button {
+    padding: 15px;
+    border: 1px solid #f0dce2;
+    border-radius: 15px;
+    background: #fffafb;
+    color: #66515a;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.answer-options button:hover {
+    background: #fff0f4;
+    border-color: #e8a9bb;
+    transform: translateY(-2px);
+}
+
+.answer-options button:active {
+    transform: translateY(0);
+}
+
+.practice-result {
+    min-height: 30px;
+    margin: 20px auto;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.practice-result.correct {
+    color: #7b9b83;
+}
+
+.practice-result.wrong {
+    color: #b56f7d;
+}
+
+.practice-next {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.practice-next button {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 25px;
+    background: #e9a6b5;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.practice-next button:hover {
+    background: #df8fa2;
+    transform: translateY(-2px);
+}
+
+/* ===== 五十音練習答案狀態 ===== */
+
+.answer-options button:disabled {
+    cursor: default;
+    transform: none;
+    opacity: 1;
+}
+
+.answer-options button.answer-correct {
+    background: #e5f3e8;
+    border-color: #a8c9ae;
+    color: #55785d;
+}
+
+.answer-options button.answer-wrong {
+    background: #fbe5e9;
+    border-color: #e2a7b2;
+    color: #a35d6c;
+}
+
+/* ===== 五十音練習統計 ===== */
+
+.practice-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin: 25px auto;
+}
+
+.practice-stats div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 18px 10px;
+    background: #fff5f7;
+    border: 1px solid #f2dce3;
+    border-radius: 15px;
+    box-shadow: 0 3px 8px rgba(180, 130, 145, 0.08);
+}
+
+.practice-stats span {
+    color: #9b7d87;
+    font-size: 14px;
+}
+
+.practice-stats strong {
+    color: #c47f93;
+    font-size: 25px;
+}
+
+/* 手機版排列 */
+@media (max-width: 600px) {
+    .practice-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ===== 測驗結束畫面 ===== */
+
+.quiz-finish {
+    max-width: 350px;
+    margin: 20px auto;
+    padding: 25px;
+    background: #fff5f7;
+    border: 1px solid #f0dce2;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(180, 130, 145, 0.1);
+}
+
+.quiz-finish h2 {
+    color: #c47f93;
+    margin-bottom: 20px;
+}
+
+.quiz-finish p {
+    color: #806873;
+    font-size: 16px;
+    margin: 12px 0;
+}
+
+.quiz-finish button {
+    margin-top: 15px;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 25px;
+    background: #e9a6b5;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.quiz-finish button:hover {
+    background: #df8fa2;
+    transform: translateY(-2px);
+}
+
+
+/* ===== 五十音練習頁面美化 ===== */
+
+.practice-section {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 25px;
+    background: #ffffff;
+    border: 1px solid #f3e3e8;
+    border-radius: 24px;
+    box-shadow: 0 5px 18px rgba(180, 130, 145, 0.08);
+}
+
+/* 練習分類按鈕 */
+.practice-category {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.practice-category button {
+    padding: 10px 20px;
+    border: 1px solid #f0dce2;
+    border-radius: 22px;
+    background: #fffafb;
+    color: #947681;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.practice-category button:hover {
+    background: #fff0f4;
+    border-color: #e8a9bb;
+}
+
+.practice-category button.practice-category-active {
+    background: #e9a6b5;
+    border-color: #e9a6b5;
+    color: white;
+}
+
+/* 題數選擇 */
+.practice-settings {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+    color: #947681;
+}
+
+.practice-settings select {
+    padding: 8px 15px;
+    border: 1px solid #edcbd5;
+    border-radius: 12px;
+    background: #fffafb;
+    color: #806873;
+    font-size: 14px;
+    outline: none;
+}
+
+/* 題目區 */
+.practice-question {
+    margin: 25px auto;
+    padding: 25px 15px;
+    background: #fff5f7;
+    border-radius: 20px;
+}
+
+#questionKana {
+    color: #bd8193;
+}
+
+/* 統計卡片 */
+.practice-stats {
+    gap: 12px;
+}
+
+.practice-stats div {
+    transition: 0.2s ease;
+}
+
+.practice-stats div:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(180, 130, 145, 0.12);
+}
+
+/* 答案按鈕 */
+.answer-options button {
+    min-height: 60px;
+    border-radius: 16px;
+}
+
+.answer-options button:not(:disabled):hover {
+    background: #fff0f4;
+    border-color: #e8a9bb;
+}
+
+/* 下一題按鈕 */
+.practice-next button {
+    box-shadow: 0 3px 8px rgba(180, 130, 145, 0.15);
+}
+
+/* 手機版 */
+@media (max-width: 600px) {
+    .practice-section {
+        padding: 15px;
+        border-radius: 18px;
+    }
+
+    .practice-category {
+        gap: 8px;
+    }
+
+    .practice-category button {
+        padding: 9px 13px;
+        font-size: 13px;
+    }
+
+    .answer-options {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    #questionKana {
+        font-size: 64px;
+    }
+}

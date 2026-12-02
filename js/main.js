@@ -2,6 +2,11 @@ function startKana() {
     window.location.href = "kana.html";
 }
 
+// 前往五十音練習
+function startKanaPractice() {
+    location.href = "kana-practice.html";
+}
+
 function startVocabulary() {
     window.location.href = "vocabulary.html";
 }

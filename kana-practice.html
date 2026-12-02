@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>五十音練習 - 日本語學習</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>🌸 五十音練習</h1>
+        <p>看看你記得多少五十音！</p>
+    </header>
+
+    <main class="container">
+
+        <div class="back-home">
+            <button onclick="location.href='kana.html'">
+                ← 回到五十音
+            </button>
+        </div>
+
+        <section class="practice-section">
+
+            <div class="practice-category">
+
+                <button onclick="switchPracticeCategory('hiragana')" class="practice-category-active">
+                    平假名
+                </button>
+
+                <button onclick="switchPracticeCategory('katakana')">
+                    片假名
+                </button>
+
+                <button onclick="switchPracticeCategory('dakuten')">
+                    濁音／半濁音
+                </button>
+
+                <button onclick="switchPracticeCategory('youon')">
+                    拗音
+                </button>
+
+            </div>
+
+            <div class="practice-settings">
+                <label for="questionLimit">測驗題數：</label>
+
+                <select id="questionLimit" onchange="changeQuestionLimit()">
+                    <option value="5">5 題</option>
+                    <option value="10" selected>10 題</option>
+                    <option value="20">20 題</option>
+                </select>
+            </div>
+
+            <div class="practice-stats">
+
+                <div>
+                    <span>題數</span>
+                    <strong id="totalQuestions">0</strong>
+                </div>
+
+                <div>
+                    <span>答對</span>
+                    <strong id="correctQuestions">0</strong>
+                </div>
+
+                <div>
+                    <span>答錯</span>
+                    <strong id="wrongQuestions">0</strong>
+                </div>
+
+                <div>
+                    <span>正確率</span>
+                    <strong id="accuracy">0%</strong>
+                </div>
+
+            </div>
+
+            <div class="practice-question">
+                <p>這個假名的羅馬拼音是？</p>
+
+                <div id="questionKana">あ</div>
+            </div>
+
+            <div id="answerOptions" class="answer-options">
+                <!-- 答案按鈕會由 JavaScript 產生 -->
+            </div>
+
+            <div id="practiceResult" class="practice-result"></div>
+
+            <div class="practice-next">
+                <button onclick="nextQuestion()">
+                    下一題 →
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/kana-practice.js"></script>
+
+</body>
+
+</html>
