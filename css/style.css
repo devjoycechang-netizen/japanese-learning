@@ -1525,3 +1525,220 @@ body {
     font-size: 14px;
     margin-bottom: 10px;
 }
+
+
+/* =========================
+   文法練習
+========================= */
+
+.grammar-practice-section {
+    width: 90%;
+    max-width: 800px;
+    margin: 30px auto;
+}
+
+.grammar-practice-settings {
+    text-align: center;
+    background: #fff5f8;
+    padding: 25px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+}
+
+.grammar-practice-settings button,
+.grammar-quiz-next,
+.grammar-quiz-result button {
+    background: #e8a3bc;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    margin: 8px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.grammar-practice-settings button:hover,
+.grammar-quiz-next:hover,
+.grammar-quiz-result button:hover {
+    background: #d786a5;
+}
+
+.grammar-quiz-card,
+.grammar-quiz-result {
+    background: white;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+.grammar-quiz-progress {
+    color: #d17c9b;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.grammar-quiz-progress-bar {
+    height: 8px;
+    background: #f5e5eb;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 25px;
+}
+
+.grammar-quiz-progress-bar div {
+    height: 100%;
+    background: #e8a3bc;
+    transition: width 0.3s;
+}
+
+.grammar-quiz-card h2 {
+    text-align: center;
+    font-size: 20px;
+}
+
+.grammar-quiz-question {
+    background: #fff5f8;
+    color: #c66f91;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    padding: 25px 15px;
+    border-radius: 15px;
+    margin: 20px 0;
+}
+
+.grammar-quiz-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.grammar-quiz-option {
+    padding: 18px 10px;
+    background: white;
+    border: 2px solid #f0dce4;
+    border-radius: 12px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.grammar-quiz-option:hover:not(:disabled) {
+    background: #fff5f8;
+    border-color: #e8a3bc;
+}
+
+.grammar-quiz-option:disabled {
+    cursor: default;
+}
+
+.grammar-quiz-option.correct {
+    background: #e8f7ed;
+    border-color: #79bd91;
+    color: #368653;
+}
+
+.grammar-quiz-option.wrong {
+    background: #fff0f0;
+    border-color: #e69a9a;
+    color: #c65d5d;
+}
+
+.grammar-quiz-correct,
+.grammar-quiz-wrong {
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 12px;
+}
+
+.grammar-quiz-correct {
+    background: #e8f7ed;
+    color: #368653;
+}
+
+.grammar-quiz-wrong {
+    background: #fff0f0;
+    color: #c65d5d;
+}
+
+.grammar-quiz-explanation {
+    background: #fff9fb;
+    padding: 18px;
+    border-radius: 12px;
+    margin-top: 15px;
+    line-height: 1.8;
+}
+
+.grammar-quiz-example {
+    border-top: 1px solid #f0dce4;
+    padding-top: 10px;
+    margin-top: 10px;
+}
+
+.grammar-quiz-example button {
+    background: #f6e4eb;
+    color: #b96686;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.grammar-quiz-next {
+    display: block;
+    width: 100%;
+    margin: 20px 0 0;
+}
+
+.grammar-quiz-result {
+    text-align: center;
+}
+
+.grammar-result-score {
+    font-size: 48px;
+    font-weight: bold;
+    color: #d17c9b;
+    margin: 20px;
+}
+
+.grammar-result-correct {
+    color: #368653;
+}
+
+.grammar-result-wrong {
+    color: #c65d5d;
+}
+
+.grammar-practice-back {
+    text-align: center;
+    margin: 25px;
+}
+
+.grammar-practice-back a {
+    color: #c66f91;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    .grammar-quiz-options {
+        grid-template-columns: 1fr;
+    }
+
+    .grammar-quiz-question {
+        font-size: 20px;
+    }
+}
+
+.grammar-practice-link {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.grammar-practice-link a {
+    display: inline-block;
+    background: #e8a3bc;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 12px;
+}

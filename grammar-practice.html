@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>文法練習 - 日本語學習</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>🌸 文法練習</h1>
+        <p>透過測驗加深日文文法記憶</p>
+    </header>
+
+    <main class="grammar-practice-section">
+
+        <div class="grammar-practice-settings">
+            <h2>選擇測驗題數</h2>
+
+            <button onclick="startGrammarQuiz(5)">5 題</button>
+            <button onclick="startGrammarQuiz(10)">10 題</button>
+            <button onclick="startGrammarQuiz(20)">20 題</button>
+        </div>
+
+        <div id="grammarQuizContainer"></div>
+
+        <div class="grammar-practice-back">
+            <a href="grammar.html">← 返回文法學習</a>
+        </div>
+
+    </main>
+
+    <script src="js/grammar-practice.js"></script>
+
+</body>
+
+</html>
