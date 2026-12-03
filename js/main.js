@@ -12,7 +12,7 @@ function startVocabulary() {
 }
 
 function startGrammar() {
-    alert("文法功能準備中！");
+    location.href = "grammar.html";
 }
 
 function startQuiz() {

@@ -1,0 +1,887 @@
+
+[
+    {
+        "category": "basic",
+        "title": "です",
+        "meaning": "是～",
+        "explanation": "です用於名詞或形容動詞句尾，表示肯定，讓語氣更加禮貌。",
+        "usage": "名詞 ＋ です",
+        "example": "わたしは学生です。",
+        "reading": "わたしはがくせいです。",
+        "translation": "我是學生。",
+        "breakdown": [
+            { "word": "わたし", "meaning": "我" },
+            { "word": "は", "meaning": "主題助詞，讀音為わ" },
+            { "word": "学生", "meaning": "がくせい：學生" },
+            { "word": "です", "meaning": "表示肯定的禮貌語氣" }
+        ]
+    },
+    {
+        "category": "basic",
+        "title": "ですか",
+        "meaning": "是～嗎？",
+        "explanation": "在句尾加上「か」，可以將肯定句變成疑問句，通常不需要改變語序。",
+        "usage": "名詞 ＋ ですか",
+        "example": "あなたは学生ですか。",
+        "reading": "あなたはがくせいですか。",
+        "translation": "你是學生嗎？",
+        "breakdown": [
+            { "word": "あなた", "meaning": "你" },
+            { "word": "は", "meaning": "主題助詞" },
+            { "word": "学生", "meaning": "がくせい：學生" },
+            { "word": "です", "meaning": "禮貌肯定語氣" },
+            { "word": "か", "meaning": "疑問助詞" }
+        ]
+    },
+    {
+        "category": "basic",
+        "title": "ではありません",
+        "meaning": "不是～",
+        "explanation": "這是「です」的禮貌否定形式，用來表示某人或某物不是什麼。口語中也常使用「じゃありません」。",
+        "usage": "名詞 ＋ ではありません",
+        "example": "わたしは先生ではありません。",
+        "reading": "わたしはせんせいではありません。",
+        "translation": "我不是老師。",
+        "breakdown": [
+            { "word": "わたし", "meaning": "我" },
+            { "word": "は", "meaning": "主題助詞" },
+            { "word": "先生", "meaning": "せんせい：老師" },
+            { "word": "ではありません", "meaning": "不是（禮貌否定）" }
+        ]
+    },
+    {
+        "category": "basic",
+        "title": "でした",
+        "meaning": "以前是～",
+        "explanation": "でした是です的過去式，用來表示過去的身分或狀態。",
+        "usage": "名詞 ＋ でした",
+        "example": "昨日は休みでした。",
+        "reading": "きのうはやすみでした。",
+        "translation": "昨天是休假日。",
+        "breakdown": [
+            { "word": "昨日", "meaning": "きのう：昨天" },
+            { "word": "は", "meaning": "主題助詞" },
+            { "word": "休み", "meaning": "やすみ：休假、休息" },
+            { "word": "でした", "meaning": "是（過去式）" }
+        ]
+    },
+    {
+        "category": "basic",
+        "title": "ではありませんでした",
+        "meaning": "以前不是～",
+        "explanation": "這是です的過去否定形式，用來表示過去某個時間點並非某種身分或狀態。",
+        "usage": "名詞 ＋ ではありませんでした",
+        "example": "昨日は休みではありませんでした。",
+        "reading": "きのうはやすみではありませんでした。",
+        "translation": "昨天不是休假日。",
+        "breakdown": [
+            { "word": "昨日", "meaning": "きのう：昨天" },
+            { "word": "は", "meaning": "主題助詞" },
+            { "word": "休み", "meaning": "やすみ：休假、休息" },
+            { "word": "ではありませんでした", "meaning": "不是（過去否定）" }
+        ]
+    },
+    {
+        "category": "basic",
+        "title": "これ・それ・あれ",
+        "meaning": "這個、那個、那個（遠方）",
+        "explanation": "これ指靠近說話者的物品；それ指靠近聽話者的物品；あれ指離雙方都較遠的物品。",
+        "usage": "これ／それ／あれ ＋ は ＋ 名詞句",
+        "example": "これは本です。",
+        "reading": "これはほんです。",
+        "translation": "這是一本書。",
+        "breakdown": [
+            { "word": "これ", "meaning": "這個" },
+            { "word": "は", "meaning": "主題助詞" },
+            { "word": "本", "meaning": "ほん：書" },
+            { "word": "です", "meaning": "禮貌肯定語氣" }
+        ]
+    },
+    {
+        "category": "basic",
+        "title": "この・その・あの",
+        "meaning": "這個～、那個～",
+        "explanation": "用來修飾後面的名詞，表示物品的位置。這些詞後面必須接名詞。",
+        "usage": "この／その／あの ＋ 名詞",
+        "example": "この本はおもしろいです。",
+        "reading": "このほんはおもしろいです。",
+        "translation": "這本書很有趣。",
+        "breakdown": [
+            { "word": "この", "meaning": "這個（修飾名詞）" },
+            { "word": "本", "meaning": "ほん：書" },
+            { "word": "は", "meaning": "主題助詞" },
+            { "word": "おもしろい", "meaning": "有趣的" },
+            { "word": "です", "meaning": "禮貌語氣" }
+        ]
+    },
+    {
+        "category": "basic",
+        "title": "ここ・そこ・あそこ",
+        "meaning": "這裡、那裡、那邊",
+        "explanation": "表示地點。ここ是說話者附近，そこ是聽話者附近，あそこ是離雙方都較遠的地方。",
+        "usage": "ここ／そこ／あそこ ＋ は ＋ 地點",
+        "example": "ここは学校です。",
+        "reading": "ここはがっこうです。",
+        "translation": "這裡是學校。",
+        "breakdown": [
+            { "word": "ここ", "meaning": "這裡" },
+            { "word": "は", "meaning": "主題助詞" },
+            { "word": "学校", "meaning": "がっこう：學校" },
+            { "word": "です", "meaning": "禮貌肯定語氣" }
+        ]
+    },
+    {
+        "category": "basic",
+        "title": "あります",
+        "meaning": "有～（無生命物品）",
+        "explanation": "あります用來表示物品、植物或其他無生命事物的存在，也可以表示擁有。",
+        "usage": "地點 ＋ に ＋ 物品 ＋ が ＋ あります",
+        "example": "机の上に本があります。",
+        "reading": "つくえのうえにほんがあります。",
+        "translation": "桌子上有一本書。",
+        "breakdown": [
+            { "word": "机", "meaning": "つくえ：桌子" },
+            { "word": "の", "meaning": "連接名詞" },
+            { "word": "上", "meaning": "うえ：上面" },
+            { "word": "に", "meaning": "表示存在的位置" },
+            { "word": "本", "meaning": "ほん：書" },
+            { "word": "が", "meaning": "主語助詞" },
+            { "word": "あります", "meaning": "有、存在" }
+        ]
+    },
+    {
+        "category": "basic",
+        "title": "います",
+        "meaning": "有～（人或動物）",
+        "explanation": "います用來表示人或動物的存在，與表示無生命物品存在的あります不同。",
+        "usage": "地點 ＋ に ＋ 人或動物 ＋ が ＋ います",
+        "example": "部屋に猫がいます。",
+        "reading": "へやにねこがいます。",
+        "translation": "房間裡有一隻貓。",
+        "breakdown": [
+            { "word": "部屋", "meaning": "へや：房間" },
+            { "word": "に", "meaning": "表示存在的位置" },
+            { "word": "猫", "meaning": "ねこ：貓" },
+            { "word": "が", "meaning": "主語助詞" },
+            { "word": "います", "meaning": "有、存在（人或動物）" }
+        ]
+    },
+    {
+        "category": "particle",
+        "title": "は",
+        "meaning": "主題助詞",
+        "explanation": "は用來提示句子的主題，告訴聽者接下來要談論的對象。作為助詞時讀作「わ」。",
+        "usage": "名詞 ＋ は ＋ 說明",
+        "example": "わたしは台湾人です。",
+        "reading": "わたしはたいわんじんです。",
+        "translation": "我是台灣人。",
+        "breakdown": [
+            { "word": "わたし", "meaning": "我" },
+            { "word": "は", "meaning": "主題助詞，讀音為わ" },
+            { "word": "台湾人", "meaning": "たいわんじん：台灣人" },
+            { "word": "です", "meaning": "禮貌肯定語氣" }
+        ]
+    },
+    {
+        "category": "particle",
+        "title": "が",
+        "meaning": "主語助詞",
+        "explanation": "が用來標示句子的主語，也常用於強調新出現的資訊或描述某種能力、喜好。",
+        "usage": "名詞 ＋ が ＋ 動詞／形容詞",
+        "example": "猫がいます。",
+        "reading": "ねこがいます。",
+        "translation": "有一隻貓。",
+        "breakdown": [
+            { "word": "猫", "meaning": "ねこ：貓" },
+            { "word": "が", "meaning": "主語助詞" },
+            { "word": "います", "meaning": "存在（人或動物）" }
+        ]
+    },
+    {
+        "category": "particle",
+        "title": "を",
+        "meaning": "動作對象助詞",
+        "explanation": "を用來標示動作所作用的對象，助詞時讀作「お」。",
+        "usage": "名詞 ＋ を ＋ 動詞",
+        "example": "水を飲みます。",
+        "reading": "みずをのみます。",
+        "translation": "喝水。",
+        "breakdown": [
+            { "word": "水", "meaning": "みず：水" },
+            { "word": "を", "meaning": "動作對象助詞，讀音為お" },
+            { "word": "飲みます", "meaning": "のみます：喝" }
+        ]
+    },
+    {
+        "category": "particle",
+        "title": "に",
+        "meaning": "時間、目的地、存在位置",
+        "explanation": "に可以表示動作發生的時間、移動的目的地，以及人或物品存在的位置。",
+        "usage": "時間／地點 ＋ に",
+        "example": "七時に起きます。",
+        "reading": "しちじにおきます。",
+        "translation": "七點起床。",
+        "breakdown": [
+            { "word": "七時", "meaning": "しちじ：七點" },
+            { "word": "に", "meaning": "表示時間" },
+            { "word": "起きます", "meaning": "おきます：起床" }
+        ]
+    },
+    {
+        "category": "particle",
+        "title": "で",
+        "meaning": "動作發生的場所、手段",
+        "explanation": "で可以表示動作進行的場所，也可以表示使用的工具或交通方式。",
+        "usage": "地點／工具 ＋ で ＋ 動詞",
+        "example": "学校で勉強します。",
+        "reading": "がっこうでべんきょうします。",
+        "translation": "在學校讀書。",
+        "breakdown": [
+            { "word": "学校", "meaning": "がっこう：學校" },
+            { "word": "で", "meaning": "表示動作發生的場所" },
+            { "word": "勉強します", "meaning": "べんきょうします：讀書、學習" }
+        ]
+    },
+    {
+        "category": "particle",
+        "title": "へ",
+        "meaning": "移動方向",
+        "explanation": "へ表示移動的方向或目的地，作為助詞時讀作「え」。",
+        "usage": "地點 ＋ へ ＋ 移動動詞",
+        "example": "日本へ行きます。",
+        "reading": "にほんへいきます。",
+        "translation": "前往日本。",
+        "breakdown": [
+            { "word": "日本", "meaning": "にほん：日本" },
+            { "word": "へ", "meaning": "方向助詞，讀音為え" },
+            { "word": "行きます", "meaning": "いきます：去" }
+        ]
+    },
+    {
+        "category": "particle",
+        "title": "の",
+        "meaning": "表示所屬、修飾關係",
+        "explanation": "の用來連接兩個名詞，表示所屬、關係或修飾。",
+        "usage": "名詞 ＋ の ＋ 名詞",
+        "example": "これはわたしの本です。",
+        "reading": "これはわたしのほんです。",
+        "translation": "這是我的書。",
+        "breakdown": [
+            { "word": "これ", "meaning": "這個" },
+            { "word": "は", "meaning": "主題助詞" },
+            { "word": "わたし", "meaning": "我" },
+            { "word": "の", "meaning": "表示所屬，的" },
+            { "word": "本", "meaning": "ほん：書" },
+            { "word": "です", "meaning": "禮貌肯定語氣" }
+        ]
+    },
+    {
+        "category": "particle",
+        "title": "も",
+        "meaning": "也",
+        "explanation": "も用來表示與前面提到的事物相同，也有「也、同樣」的意思。",
+        "usage": "名詞 ＋ も",
+        "example": "わたしも学生です。",
+        "reading": "わたしもがくせいです。",
+        "translation": "我也是學生。",
+        "breakdown": [
+            { "word": "わたし", "meaning": "我" },
+            { "word": "も", "meaning": "也" },
+            { "word": "学生", "meaning": "がくせい：學生" },
+            { "word": "です", "meaning": "禮貌肯定語氣" }
+        ]
+    },
+    {
+        "category": "particle",
+        "title": "と",
+        "meaning": "和、與",
+        "explanation": "と可以用來連接名詞，表示一起或列舉完整的對象。",
+        "usage": "名詞 ＋ と ＋ 名詞",
+        "example": "友達と学校へ行きます。",
+        "reading": "ともだちとがっこうへいきます。",
+        "translation": "和朋友一起去學校。",
+        "breakdown": [
+            { "word": "友達", "meaning": "ともだち：朋友" },
+            { "word": "と", "meaning": "和、與" },
+            { "word": "学校", "meaning": "がっこう：學校" },
+            { "word": "へ", "meaning": "方向助詞" },
+            { "word": "行きます", "meaning": "いきます：去" }
+        ]
+    },
+    {
+        "category": "particle",
+        "title": "から",
+        "meaning": "從～開始",
+        "explanation": "から可以表示時間或地點的起點，也可以表示原因。",
+        "usage": "時間／地點 ＋ から",
+        "example": "九時から勉強します。",
+        "reading": "くじからべんきょうします。",
+        "translation": "從九點開始讀書。",
+        "breakdown": [
+            { "word": "九時", "meaning": "くじ：九點" },
+            { "word": "から", "meaning": "從～開始" },
+            { "word": "勉強します", "meaning": "べんきょうします：讀書、學習" }
+        ]
+    },
+    {
+        "category": "particle",
+        "title": "まで",
+        "meaning": "到～為止",
+        "explanation": "まで表示時間或地點的終點，常與から一起使用。",
+        "usage": "時間／地點 ＋ まで",
+        "example": "五時まで働きます。",
+        "reading": "ごじまではたらきます。",
+        "translation": "工作到五點。",
+        "breakdown": [
+            { "word": "五時", "meaning": "ごじ：五點" },
+            { "word": "まで", "meaning": "到～為止" },
+            { "word": "働きます", "meaning": "はたらきます：工作" }
+        ]
+    },
+    {
+        "category": "particle",
+        "title": "や",
+        "meaning": "和～等",
+        "explanation": "や用來列舉部分項目，表示還有其他未列出的事物，與と的完整列舉不同。",
+        "usage": "名詞 ＋ や ＋ 名詞",
+        "example": "机の上に本やペンがあります。",
+        "reading": "つくえのうえにほんやぺんがあります。",
+        "translation": "桌子上有書和筆等物品。",
+        "breakdown": [
+            { "word": "机", "meaning": "つくえ：桌子" },
+            { "word": "の", "meaning": "連接名詞" },
+            { "word": "上", "meaning": "うえ：上面" },
+            { "word": "に", "meaning": "表示存在的位置" },
+            { "word": "本", "meaning": "ほん：書" },
+            { "word": "や", "meaning": "和～等（部分列舉）" },
+            { "word": "ペン", "meaning": "筆" },
+            { "word": "が", "meaning": "主語助詞" },
+            { "word": "あります", "meaning": "有、存在" }
+        ]
+    },
+    {
+        "category": "verb",
+        "title": "ます",
+        "meaning": "動詞禮貌肯定形",
+        "explanation": "ます接在動詞的連用形後面，表示禮貌的現在或未來動作。",
+        "usage": "動詞ます形",
+        "example": "毎日学校へ行きます。",
+        "reading": "まいにちがっこうへいきます。",
+        "translation": "每天去學校。",
+        "breakdown": [
+            { "word": "毎日", "meaning": "まいにち：每天" },
+            { "word": "学校", "meaning": "がっこう：學校" },
+            { "word": "へ", "meaning": "方向助詞" },
+            { "word": "行きます", "meaning": "いきます：去" }
+        ]
+    },
+    {
+        "category": "verb",
+        "title": "ません",
+        "meaning": "動詞禮貌否定形",
+        "explanation": "ません是ます的否定形式，用來表示不做某個動作。",
+        "usage": "動詞ます形去掉ます ＋ ません",
+        "example": "今日は学校へ行きません。",
+        "reading": "きょうはがっこうへいきません。",
+        "translation": "今天不去學校。",
+        "breakdown": [
+            { "word": "今日", "meaning": "きょう：今天" },
+            { "word": "は", "meaning": "主題助詞" },
+            { "word": "学校", "meaning": "がっこう：學校" },
+            { "word": "へ", "meaning": "方向助詞" },
+            { "word": "行きません", "meaning": "いきません：不去" }
+        ]
+    },
+    {
+        "category": "verb",
+        "title": "ました",
+        "meaning": "動詞禮貌過去形",
+        "explanation": "ました是ます的過去式，用來表示已經完成的動作。",
+        "usage": "動詞ます形去掉ます ＋ ました",
+        "example": "昨日映画を見ました。",
+        "reading": "きのうえいがをみました。",
+        "translation": "昨天看了電影。",
+        "breakdown": [
+            { "word": "昨日", "meaning": "きのう：昨天" },
+            { "word": "映画", "meaning": "えいが：電影" },
+            { "word": "を", "meaning": "動作對象助詞" },
+            { "word": "見ました", "meaning": "みました：看了" }
+        ]
+    },
+    {
+        "category": "verb",
+        "title": "ませんでした",
+        "meaning": "動詞禮貌過去否定形",
+        "explanation": "ませんでした表示過去沒有進行某個動作，是ません的過去否定形式。",
+        "usage": "動詞ます形去掉ます ＋ ませんでした",
+        "example": "昨日テレビを見ませんでした。",
+        "reading": "きのうてれびをみませんでした。",
+        "translation": "昨天沒有看電視。",
+        "breakdown": [
+            { "word": "昨日", "meaning": "きのう：昨天" },
+            { "word": "テレビ", "meaning": "電視" },
+            { "word": "を", "meaning": "動作對象助詞" },
+            { "word": "見ませんでした", "meaning": "みませんでした：沒有看" }
+        ]
+    },
+    {
+        "category": "verb",
+        "title": "て形",
+        "meaning": "動詞て形",
+        "explanation": "て形可以用來連接動作、提出請求，也能搭配其他文法表達不同意思。",
+        "usage": "動詞て形",
+        "example": "ご飯を食べて、学校へ行きます。",
+        "reading": "ごはんをたべて、がっこうへいきます。",
+        "translation": "吃完飯後去學校。",
+        "breakdown": [
+            { "word": "ご飯", "meaning": "ごはん：飯" },
+            { "word": "を", "meaning": "動作對象助詞" },
+            { "word": "食べて", "meaning": "たべて：吃（て形）" },
+            { "word": "学校", "meaning": "がっこう：學校" },
+            { "word": "へ", "meaning": "方向助詞" },
+            { "word": "行きます", "meaning": "いきます：去" }
+        ]
+    },
+    {
+        "category": "verb",
+        "title": "ない形",
+        "meaning": "動詞普通形否定",
+        "explanation": "ない形是動詞的普通否定形式，常用於口語及其他文法組合。",
+        "usage": "動詞ない形",
+        "example": "朝ご飯を食べない。",
+        "reading": "あさごはんをたべない。",
+        "translation": "不吃早餐。",
+        "breakdown": [
+            { "word": "朝ご飯", "meaning": "あさごはん：早餐" },
+            { "word": "を", "meaning": "動作對象助詞" },
+            { "word": "食べない", "meaning": "たべない：不吃" }
+        ]
+    },
+    {
+        "category": "verb",
+        "title": "たいです",
+        "meaning": "想要做～",
+        "explanation": "たいです接在動詞ます形去掉ます後面，用來表達說話者想做某件事。",
+        "usage": "動詞ます形去掉ます ＋ たいです",
+        "example": "日本へ行きたいです。",
+        "reading": "にほんへいきたいです。",
+        "translation": "我想去日本。",
+        "breakdown": [
+            { "word": "日本", "meaning": "にほん：日本" },
+            { "word": "へ", "meaning": "方向助詞" },
+            { "word": "行きたいです", "meaning": "いきたいです：想去" }
+        ]
+    },
+    {
+        "category": "verb",
+        "title": "ましょう",
+        "meaning": "一起～吧",
+        "explanation": "ましょう接在動詞ます形去掉ます後面，用來邀請對方一起做某件事。",
+        "usage": "動詞ます形去掉ます ＋ ましょう",
+        "example": "一緒に行きましょう。",
+        "reading": "いっしょにいきましょう。",
+        "translation": "一起去吧。",
+        "breakdown": [
+            { "word": "一緒に", "meaning": "いっしょに：一起" },
+            { "word": "行きましょう", "meaning": "いきましょう：一起去吧" }
+        ]
+    },
+    {
+        "category": "verb",
+        "title": "てください",
+        "meaning": "請做～",
+        "explanation": "動詞て形加上ください，可以用來禮貌地請求對方做某件事。",
+        "usage": "動詞て形 ＋ ください",
+        "example": "ここに名前を書いてください。",
+        "reading": "ここになまえをかいてください。",
+        "translation": "請在這裡寫上名字。",
+        "breakdown": [
+            { "word": "ここ", "meaning": "這裡" },
+            { "word": "に", "meaning": "表示位置" },
+            { "word": "名前", "meaning": "なまえ：名字" },
+            { "word": "を", "meaning": "動作對象助詞" },
+            { "word": "書いてください", "meaning": "かいてください：請寫" }
+        ]
+    },
+    {
+        "category": "adjective",
+        "title": "い形容詞",
+        "meaning": "い形容詞的基本用法",
+        "explanation": "い形容詞通常以「い」結尾，可以直接放在名詞前面修飾名詞，也可以放在句尾描述狀態。",
+        "usage": "い形容詞 ＋ 名詞／です",
+        "example": "この店は安いです。",
+        "reading": "このみせはやすいです。",
+        "translation": "這家店很便宜。",
+        "breakdown": [
+            { "word": "この", "meaning": "這個" },
+            { "word": "店", "meaning": "みせ：店" },
+            { "word": "は", "meaning": "主題助詞" },
+            { "word": "安い", "meaning": "やすい：便宜的" },
+            { "word": "です", "meaning": "禮貌語氣" }
+        ]
+    },
+    {
+        "category": "adjective",
+        "title": "な形容詞",
+        "meaning": "な形容詞的基本用法",
+        "explanation": "な形容詞修飾名詞時需要加上「な」，放在句尾描述狀態時則直接接です。",
+        "usage": "な形容詞 ＋ な ＋ 名詞；な形容詞 ＋ です",
+        "example": "この町は静かです。",
+        "reading": "このまちはしずかです。",
+        "translation": "這個城鎮很安靜。",
+        "breakdown": [
+            { "word": "この", "meaning": "這個" },
+            { "word": "町", "meaning": "まち：城鎮" },
+            { "word": "は", "meaning": "主題助詞" },
+            { "word": "静か", "meaning": "しずか：安靜" },
+            { "word": "です", "meaning": "禮貌語氣" }
+        ]
+    },
+    {
+        "category": "adjective",
+        "title": "い形容詞否定",
+        "meaning": "不～、不是～",
+        "explanation": "い形容詞要變成否定時，通常去掉最後的「い」，再加上「くないです」。",
+        "usage": "い形容詞去掉い ＋ くないです",
+        "example": "この料理は高くないです。",
+        "reading": "このりょうりはたかくないです。",
+        "translation": "這道料理不貴。",
+        "breakdown": [
+            { "word": "この", "meaning": "這個" },
+            { "word": "料理", "meaning": "りょうり：料理" },
+            { "word": "は", "meaning": "主題助詞" },
+            { "word": "高くない", "meaning": "たかくない：不貴" },
+            { "word": "です", "meaning": "禮貌語氣" }
+        ]
+    },
+    {
+        "category": "adjective",
+        "title": "い形容詞過去式",
+        "meaning": "以前是～、過去很～",
+        "explanation": "い形容詞變成過去式時，去掉最後的「い」，再加上「かったです」。",
+        "usage": "い形容詞去掉い ＋ かったです",
+        "example": "昨日は暑かったです。",
+        "reading": "きのうはあつかったです。",
+        "translation": "昨天很熱。",
+        "breakdown": [
+            { "word": "昨日", "meaning": "きのう：昨天" },
+            { "word": "は", "meaning": "主題助詞" },
+            { "word": "暑かった", "meaning": "あつかった：很熱（過去式）" },
+            { "word": "です", "meaning": "禮貌語氣" }
+        ]
+    },
+    {
+        "category": "adjective",
+        "title": "な形容詞否定",
+        "meaning": "不～、不是～",
+        "explanation": "な形容詞變成否定時，可以將句尾的「です」改成「ではありません」，表示不是某種狀態。",
+        "usage": "な形容詞 ＋ ではありません",
+        "example": "この部屋はきれいではありません。",
+        "reading": "このへやはきれいではありません。",
+        "translation": "這個房間不乾淨。",
+        "breakdown": [
+            { "word": "この", "meaning": "這個" },
+            { "word": "部屋", "meaning": "へや：房間" },
+            { "word": "は", "meaning": "主題助詞" },
+            { "word": "きれい", "meaning": "漂亮、乾淨" },
+            { "word": "ではありません", "meaning": "不是（禮貌否定）" }
+        ]
+    },
+    {
+        "category": "adjective",
+        "title": "な形容詞過去式",
+        "meaning": "以前是～、過去很～",
+        "explanation": "な形容詞的過去式，通常將句尾的「です」改成「でした」。",
+        "usage": "な形容詞 ＋ でした",
+        "example": "昨日は暇でした。",
+        "reading": "きのうはひまでした。",
+        "translation": "昨天很閒。",
+        "breakdown": [
+            { "word": "昨日", "meaning": "きのう：昨天" },
+            { "word": "は", "meaning": "主題助詞" },
+            { "word": "暇", "meaning": "ひま：空閒" },
+            { "word": "でした", "meaning": "是（過去式）" }
+        ]
+    },
+    {
+        "category": "question",
+        "title": "何（なに／なん）",
+        "meaning": "什麼",
+        "explanation": "何用來詢問事物，依照後面接續的音節，讀音可能是なに或なん。",
+        "usage": "何 ＋ ですか",
+        "example": "これは何ですか。",
+        "reading": "これはなんですか。",
+        "translation": "這是什麼？",
+        "breakdown": [
+            { "word": "これ", "meaning": "這個" },
+            { "word": "は", "meaning": "主題助詞" },
+            { "word": "何", "meaning": "なん：什麼" },
+            { "word": "ですか", "meaning": "是嗎？（疑問句）" }
+        ]
+    },
+    {
+        "category": "question",
+        "title": "誰（だれ）",
+        "meaning": "誰",
+        "explanation": "誰用來詢問人物身分或對象。",
+        "usage": "誰 ＋ ですか",
+        "example": "あの人は誰ですか。",
+        "reading": "あのひとはだれですか。",
+        "translation": "那個人是誰？",
+        "breakdown": [
+            { "word": "あの", "meaning": "那個（遠方）" },
+            { "word": "人", "meaning": "ひと：人" },
+            { "word": "は", "meaning": "主題助詞" },
+            { "word": "誰", "meaning": "だれ：誰" },
+            { "word": "ですか", "meaning": "是誰呢？" }
+        ]
+    },
+    {
+        "category": "question",
+        "title": "どこ",
+        "meaning": "哪裡",
+        "explanation": "どこ用來詢問地點或位置。",
+        "usage": "地點 ＋ は ＋ どこですか",
+        "example": "トイレはどこですか。",
+        "reading": "といれはどこですか。",
+        "translation": "廁所在哪裡？",
+        "breakdown": [
+            { "word": "トイレ", "meaning": "廁所" },
+            { "word": "は", "meaning": "主題助詞" },
+            { "word": "どこ", "meaning": "哪裡" },
+            { "word": "ですか", "meaning": "疑問句" }
+        ]
+    },
+    {
+        "category": "question",
+        "title": "いつ",
+        "meaning": "什麼時候",
+        "explanation": "いつ用來詢問事情發生的時間。",
+        "usage": "いつ ＋ 動詞",
+        "example": "日本へいつ行きますか。",
+        "reading": "にほんへいついきますか。",
+        "translation": "什麼時候去日本？",
+        "breakdown": [
+            { "word": "日本", "meaning": "にほん：日本" },
+            { "word": "へ", "meaning": "方向助詞" },
+            { "word": "いつ", "meaning": "什麼時候" },
+            { "word": "行きますか", "meaning": "いきますか：要去嗎？" }
+        ]
+    },
+    {
+        "category": "question",
+        "title": "どう",
+        "meaning": "如何、怎麼樣",
+        "explanation": "どう用來詢問狀態、感想或方式。",
+        "usage": "どう ＋ ですか",
+        "example": "日本の生活はどうですか。",
+        "reading": "にほんのせいかつはどうですか。",
+        "translation": "日本的生活如何？",
+        "breakdown": [
+            { "word": "日本", "meaning": "にほん：日本" },
+            { "word": "の", "meaning": "連接名詞" },
+            { "word": "生活", "meaning": "せいかつ：生活" },
+            { "word": "は", "meaning": "主題助詞" },
+            { "word": "どう", "meaning": "如何、怎麼樣" },
+            { "word": "ですか", "meaning": "疑問句" }
+        ]
+    },
+    {
+        "category": "question",
+        "title": "どうして",
+        "meaning": "為什麼",
+        "explanation": "どうして用來詢問原因或理由。",
+        "usage": "どうして ＋ 句子",
+        "example": "どうして日本語を勉強しますか。",
+        "reading": "どうしてにほんごをべんきょうしますか。",
+        "translation": "為什麼學習日文？",
+        "breakdown": [
+            { "word": "どうして", "meaning": "為什麼" },
+            { "word": "日本語", "meaning": "にほんご：日文" },
+            { "word": "を", "meaning": "動作對象助詞" },
+            { "word": "勉強しますか", "meaning": "べんきょうしますか：學習嗎？" }
+        ]
+    },
+    {
+        "category": "question",
+        "title": "いくら",
+        "meaning": "多少錢",
+        "explanation": "いくら用來詢問商品或服務的價格。",
+        "usage": "名詞 ＋ は ＋ いくらですか",
+        "example": "このかばんはいくらですか。",
+        "reading": "このかばんはいくらですか。",
+        "translation": "這個包包多少錢？",
+        "breakdown": [
+            { "word": "この", "meaning": "這個" },
+            { "word": "かばん", "meaning": "包包" },
+            { "word": "は", "meaning": "主題助詞" },
+            { "word": "いくら", "meaning": "多少錢" },
+            { "word": "ですか", "meaning": "疑問句" }
+        ]
+    },
+    {
+        "category": "other",
+        "title": "が好きです",
+        "meaning": "喜歡～",
+        "explanation": "用來表達喜好。喜歡的對象前面使用助詞が。",
+        "usage": "名詞 ＋ が好きです",
+        "example": "わたしは猫が好きです。",
+        "reading": "わたしはねこがすきです。",
+        "translation": "我喜歡貓。",
+        "breakdown": [
+            { "word": "わたし", "meaning": "我" },
+            { "word": "は", "meaning": "主題助詞" },
+            { "word": "猫", "meaning": "ねこ：貓" },
+            { "word": "が", "meaning": "喜好對象助詞" },
+            { "word": "好きです", "meaning": "すきです：喜歡" }
+        ]
+    },
+    {
+        "category": "other",
+        "title": "が嫌いです",
+        "meaning": "討厭、不喜歡～",
+        "explanation": "用來表達不喜歡的對象，前面使用助詞が。",
+        "usage": "名詞 ＋ が嫌いです",
+        "example": "わたしは虫が嫌いです。",
+        "reading": "わたしはむしがきらいです。",
+        "translation": "我討厭蟲子。",
+        "breakdown": [
+            { "word": "わたし", "meaning": "我" },
+            { "word": "は", "meaning": "主題助詞" },
+            { "word": "虫", "meaning": "むし：蟲子" },
+            { "word": "が", "meaning": "喜好對象助詞" },
+            { "word": "嫌いです", "meaning": "きらいです：討厭" }
+        ]
+    },
+    {
+        "category": "other",
+        "title": "がほしいです",
+        "meaning": "想要～",
+        "explanation": "用來表達想要某個物品，想要的東西前面使用助詞が。",
+        "usage": "名詞 ＋ がほしいです",
+        "example": "新しい車がほしいです。",
+        "reading": "あたらしいくるまがほしいです。",
+        "translation": "我想要一台新車。",
+        "breakdown": [
+            { "word": "新しい", "meaning": "あたらしい：新的" },
+            { "word": "車", "meaning": "くるま：車子" },
+            { "word": "が", "meaning": "想要的對象助詞" },
+            { "word": "ほしいです", "meaning": "想要" }
+        ]
+    },
+    {
+        "category": "other",
+        "title": "から（原因）",
+        "meaning": "因為～",
+        "explanation": "から可以放在句子後面表示原因或理由，相當於中文的「因為」。",
+        "usage": "原因句 ＋ から",
+        "example": "忙しいですから、行きません。",
+        "reading": "いそがしいですから、いきません。",
+        "translation": "因為很忙，所以不去。",
+        "breakdown": [
+            { "word": "忙しい", "meaning": "いそがしい：忙碌" },
+            { "word": "です", "meaning": "禮貌語氣" },
+            { "word": "から", "meaning": "因為" },
+            { "word": "行きません", "meaning": "いきません：不去" }
+        ]
+    },
+    {
+        "category": "other",
+        "title": "てもいいです",
+        "meaning": "可以做～",
+        "explanation": "動詞て形加上もいいです，表示允許做某件事情。",
+        "usage": "動詞て形 ＋ もいいです",
+        "example": "ここで写真を撮ってもいいです。",
+        "reading": "ここでしゃしんをとってもいいです。",
+        "translation": "可以在這裡拍照。",
+        "breakdown": [
+            { "word": "ここ", "meaning": "這裡" },
+            { "word": "で", "meaning": "表示動作場所" },
+            { "word": "写真", "meaning": "しゃしん：照片" },
+            { "word": "を", "meaning": "動作對象助詞" },
+            { "word": "撮ってもいいです", "meaning": "とってもいいです：可以拍攝" }
+        ]
+    },
+    {
+        "category": "other",
+        "title": "てはいけません",
+        "meaning": "不可以做～",
+        "explanation": "動詞て形加上はいけません，表示禁止做某件事情。",
+        "usage": "動詞て形 ＋ はいけません",
+        "example": "ここで写真を撮ってはいけません。",
+        "reading": "ここでしゃしんをとってはいけません。",
+        "translation": "不可以在這裡拍照。",
+        "breakdown": [
+            { "word": "ここ", "meaning": "這裡" },
+            { "word": "で", "meaning": "表示動作場所" },
+            { "word": "写真", "meaning": "しゃしん：照片" },
+            { "word": "を", "meaning": "動作對象助詞" },
+            { "word": "撮ってはいけません", "meaning": "とってはいけません：不可以拍攝" }
+        ]
+    },
+    {
+        "category": "other",
+        "title": "ています",
+        "meaning": "正在～",
+        "explanation": "動詞て形加上います，可以表示正在進行的動作或持續的狀態。",
+        "usage": "動詞て形 ＋ います",
+        "example": "今、本を読んでいます。",
+        "reading": "いま、ほんをよんでいます。",
+        "translation": "現在正在看書。",
+        "breakdown": [
+            { "word": "今", "meaning": "いま：現在" },
+            { "word": "本", "meaning": "ほん：書" },
+            { "word": "を", "meaning": "動作對象助詞" },
+            { "word": "読んでいます", "meaning": "よんでいます：正在閱讀" }
+        ]
+    },
+    {
+        "category": "other",
+        "title": "ましょうか",
+        "meaning": "要不要我～？",
+        "explanation": "ましょうか可以用來詢問對方是否需要自己幫忙做某件事情。",
+        "usage": "動詞ます形去掉ます ＋ ましょうか",
+        "example": "荷物を持ちましょうか。",
+        "reading": "にもつをもちましょうか。",
+        "translation": "要不要我幫你拿行李？",
+        "breakdown": [
+            { "word": "荷物", "meaning": "にもつ：行李" },
+            { "word": "を", "meaning": "動作對象助詞" },
+            { "word": "持ちましょうか", "meaning": "もちましょうか：要不要我拿？" }
+        ]
+    },
+    {
+        "category": "other",
+        "title": "ませんか",
+        "meaning": "要不要一起～？",
+        "explanation": "ませんか用來邀請對方一起做某件事，語氣比直接命令更加委婉。",
+        "usage": "動詞ます形去掉ます ＋ ませんか",
+        "example": "一緒に昼ご飯を食べませんか。",
+        "reading": "いっしょにひるごはんをたべませんか。",
+        "translation": "要不要一起吃午餐？",
+        "breakdown": [
+            { "word": "一緒に", "meaning": "いっしょに：一起" },
+            { "word": "昼ご飯", "meaning": "ひるごはん：午餐" },
+            { "word": "を", "meaning": "動作對象助詞" },
+            { "word": "食べませんか", "meaning": "たべませんか：要不要吃？" }
+        ]
+    },
+    {
+        "category": "other",
+        "title": "前に",
+        "meaning": "在～之前",
+        "explanation": "動詞辭書形加上前に，表示在某個動作發生之前先做另一件事。",
+        "usage": "動詞辭書形 ＋ 前に",
+        "example": "寝る前に歯を磨きます。",
+        "reading": "ねるまえにはをみがきます。",
+        "translation": "睡覺前刷牙。",
+        "breakdown": [
+            { "word": "寝る", "meaning": "ねる：睡覺" },
+            { "word": "前に", "meaning": "まえに：之前" },
+            { "word": "歯", "meaning": "は：牙齒" },
+            { "word": "を", "meaning": "動作對象助詞" },
+            { "word": "磨きます", "meaning": "みがきます：刷、磨" }
+        ]
+    }
+]
+

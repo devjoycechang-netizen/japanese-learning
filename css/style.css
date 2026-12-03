@@ -1299,3 +1299,229 @@ body {
         font-size: 64px;
     }
 }
+
+/* ===== 日文文法 ===== */
+
+.grammar-section {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* 文法分類 */
+.grammar-category {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.grammar-category button {
+    padding: 10px 22px;
+    border: 1px solid #f0dce2;
+    border-radius: 22px;
+    background: #fffafb;
+    color: #947681;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.grammar-category button:hover {
+    background: #fff0f4;
+    border-color: #e8a9bb;
+}
+
+.grammar-category button.grammar-category-active {
+    background: #e9a6b5;
+    border-color: #e9a6b5;
+    color: white;
+}
+
+/* 文法卡片 */
+.grammar-card {
+    margin-bottom: 18px;
+    padding: 25px;
+    background: #fffafb;
+    border: 1px solid #f0dce2;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(180, 130, 145, 0.08);
+    transition: 0.2s ease;
+}
+
+.grammar-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(180, 130, 145, 0.12);
+}
+
+.grammar-card h2 {
+    margin: 0 0 5px;
+    color: #c47f93;
+    font-size: 26px;
+}
+
+.grammar-meaning {
+    margin: 0 0 15px;
+    color: #947681;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.grammar-explanation {
+    margin: 0 0 18px;
+    color: #806873;
+    line-height: 1.8;
+}
+
+/* 例句 */
+.grammar-example {
+    padding: 15px 18px;
+    background: #fff5f7;
+    border-left: 4px solid #e9a6b5;
+    border-radius: 10px;
+}
+
+.grammar-example p {
+    margin: 0 0 6px;
+    color: #66515a;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.grammar-example small {
+    color: #9b7d87;
+    font-size: 14px;
+}
+
+/* 手機版 */
+@media (max-width: 600px) {
+
+    .grammar-card {
+        padding: 20px;
+    }
+
+    .grammar-category {
+        gap: 8px;
+    }
+
+    .grammar-category button {
+        padding: 9px 15px;
+        font-size: 13px;
+    }
+
+    .grammar-card h2 {
+        font-size: 23px;
+    }
+
+    .grammar-example p {
+        font-size: 16px;
+    }
+}
+
+/* 文法例句語音按鈕 */
+.grammar-speak-button {
+    margin-top: 12px;
+    padding: 7px 15px;
+    border: 1px solid #edcbd5;
+    border-radius: 18px;
+    background: #fffafb;
+    color: #b8798d;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.grammar-speak-button:hover {
+    background: #fff0f4;
+    border-color: #e8a9bb;
+}
+
+/* ===== 文法例句拆解 ===== */
+
+.grammar-breakdown-button {
+    margin-top: 15px;
+    padding: 8px 16px;
+    border: 1px solid #edcbd5;
+    border-radius: 18px;
+    background: #fff5f7;
+    color: #b8798d;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.grammar-breakdown-button:hover {
+    background: #ffeaf0;
+    border-color: #e8a9bb;
+}
+
+.grammar-breakdown {
+    display: none;
+    margin-top: 15px;
+    padding: 15px;
+    background: #fff5f7;
+    border-radius: 14px;
+}
+
+.grammar-breakdown-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 5px;
+    border-bottom: 1px solid #f0dce2;
+}
+
+.grammar-breakdown-item:last-child {
+    border-bottom: none;
+}
+
+.grammar-breakdown-item strong {
+    min-width: 70px;
+    color: #c47f93;
+    font-size: 17px;
+}
+
+.grammar-breakdown-item span {
+    color: #806873;
+    font-size: 14px;
+}
+
+/* 文法使用方式 */
+.grammar-usage {
+    margin: 12px 0 18px;
+    padding: 12px 15px;
+    background: #fff5f7;
+    border-radius: 10px;
+    color: #806873;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.grammar-usage strong {
+    color: #c47f93;
+}
+
+/* 文法例句日文 */
+.grammar-example-japanese {
+    font-size: 20px;
+    font-weight: 600;
+    color: #444;
+    margin-bottom: 5px;
+}
+
+/* 文法例句假名讀音 */
+.grammar-example-reading {
+    font-size: 15px;
+    color: #d17c9b;
+    letter-spacing: 1px;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+/* 文法例句中文翻譯 */
+.grammar-example small {
+    display: block;
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 10px;
+}

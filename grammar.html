@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>文法 - 日本語學習</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>🌸 日文文法</h1>
+        <p>從基礎句型開始學習日文</p>
+    </header>
+
+    <main class="container">
+
+        <div class="back-home">
+            <button onclick="location.href='index.html'">
+                ← 回到首頁
+            </button>
+        </div>
+
+        <section class="grammar-section">
+
+            <div class="grammar-category">
+
+                <button onclick="switchGrammarCategory('basic')" data-category="basic" class="grammar-category-active">
+                    基礎句型
+                </button>
+
+                <button onclick="switchGrammarCategory('particle')" data-category="particle">
+                    助詞
+                </button>
+
+                <button onclick="switchGrammarCategory('verb')" data-category="verb">
+                    動詞
+                </button>
+
+                <button onclick="switchGrammarCategory('adjective')" data-category="adjective">
+                    形容詞
+                </button>
+
+                <button onclick="switchGrammarCategory('question')" data-category="question">
+                    疑問句
+                </button>
+
+                <button onclick="switchGrammarCategory('other')" data-category="other">
+                    其他句型
+                </button>
+
+            </div>
+
+            <div id="grammarContainer">
+                <!-- 文法內容之後由 JavaScript 載入 -->
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/grammar.js"></script>
+
+</body>
+
+</html>
