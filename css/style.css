@@ -1742,3 +1742,152 @@ body {
     padding: 12px 25px;
     border-radius: 12px;
 }
+
+
+/* =========================
+   單字分類與卡片優化
+========================= */
+
+.vocabulary-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 25px auto;
+    width: 90%;
+}
+
+.vocabulary-tabs button {
+    background: #fff5f8;
+    color: #c66f91;
+    border: 1px solid #f0dce4;
+    padding: 10px 17px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.vocabulary-tabs button:hover,
+.vocabulary-tabs button.active {
+    background: #e8a3bc;
+    color: white;
+    border-color: #e8a3bc;
+}
+
+.vocabulary-list {
+    width: 90%;
+    max-width: 1100px;
+    margin: 25px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.vocabulary-card {
+    background: white;
+    border-radius: 18px;
+    padding: 22px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    border: 1px solid #f5e5eb;
+}
+
+.vocabulary-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.vocabulary-word {
+    font-size: 27px;
+    color: #444;
+    margin: 0;
+}
+
+.vocabulary-part-of-speech {
+    background: #fff0f5;
+    color: #c66f91;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.vocabulary-kana {
+    font-size: 19px;
+    color: #d17c9b;
+    margin: 12px 0 3px;
+}
+
+.vocabulary-romaji {
+    color: #999;
+    font-size: 14px;
+    margin: 3px 0;
+}
+
+.vocabulary-meaning {
+    font-size: 17px;
+    font-weight: bold;
+    color: #555;
+    margin: 12px 0;
+}
+
+.vocabulary-speak-button,
+.vocabulary-example-speak {
+    background: #f8e8ee;
+    color: #b96686;
+    border: none;
+    padding: 8px 13px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.vocabulary-example {
+    background: #fff8fa;
+    border-radius: 13px;
+    padding: 15px;
+    margin-top: 18px;
+}
+
+.vocabulary-example-title {
+    color: #c66f91;
+    font-weight: bold;
+    margin: 0 0 10px;
+}
+
+.vocabulary-example-japanese {
+    color: #444;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.7;
+}
+
+.vocabulary-example-reading {
+    color: #d17c9b;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.vocabulary-example-meaning {
+    color: #888;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.vocabulary-speak-button:hover,
+.vocabulary-example-speak:hover {
+    background: #e8a3bc;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .vocabulary-list {
+        grid-template-columns: 1fr;
+    }
+
+    .vocabulary-tabs {
+        justify-content: flex-start;
+    }
+}
