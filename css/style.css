@@ -1891,3 +1891,309 @@ body {
         justify-content: flex-start;
     }
 }
+
+/* =========================
+   五十音手寫練習
+========================= */
+
+.handwriting-page {
+    width: 92%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+.handwriting-navigation {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.handwriting-navigation a {
+    color: #c66f91;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.handwriting-section {
+    background: white;
+    padding: 28px;
+    border-radius: 20px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+}
+
+.handwriting-section h2 {
+    text-align: center;
+    color: #c66f91;
+    margin-bottom: 20px;
+}
+
+.handwriting-category {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.handwriting-category button,
+.handwriting-mode button {
+    border: 1px solid #f0dce4;
+    background: #fff5f8;
+    color: #c66f91;
+    border-radius: 20px;
+    padding: 10px 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.handwriting-category button.active,
+.handwriting-mode button.active {
+    background: #e8a3bc;
+    color: white;
+    border-color: #e8a3bc;
+}
+
+.handwriting-progress {
+    display: flex;
+    justify-content: space-between;
+    color: #999;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.handwriting-character-area {
+    text-align: center;
+    background: #fff8fa;
+    border-radius: 18px;
+    padding: 22px;
+    margin-bottom: 22px;
+}
+
+.handwriting-character {
+    color: #c66f91;
+    font-size: 65px;
+    font-weight: bold;
+    line-height: 1.3;
+}
+
+.handwriting-romaji {
+    color: #d17c9b;
+    font-size: 18px;
+    margin-top: 5px;
+}
+
+.handwriting-word {
+    color: #555;
+    font-size: 19px;
+    margin-top: 12px;
+}
+
+.handwriting-meaning {
+    color: #888;
+    font-size: 15px;
+}
+
+.handwriting-speak {
+    margin-top: 15px;
+    border: none;
+    background: #f4dce5;
+    color: #b96686;
+    border-radius: 12px;
+    padding: 9px 18px;
+    cursor: pointer;
+}
+
+.handwriting-mode {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.handwriting-instruction {
+    text-align: center;
+    color: #c66f91;
+    margin-bottom: 12px;
+}
+
+.handwriting-canvas-wrapper {
+    position: relative;
+    width: 100%;
+    height: 330px;
+    border: 2px dashed #e8c6d3;
+    border-radius: 16px;
+    overflow: hidden;
+    background-color: #fffdfd;
+    background-image:
+        linear-gradient(to right, transparent calc(50% - 1px), #f5e7ec 50%, transparent calc(50% + 1px)),
+        linear-gradient(to bottom, transparent calc(50% - 1px), #f5e7ec 50%, transparent calc(50% + 1px));
+    background-size: 100% 100%;
+}
+
+.handwriting-guide {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgba(232, 163, 188, 0.35);
+    font-size: 230px;
+    font-weight: bold;
+    pointer-events: none;
+    user-select: none;
+    line-height: 1;
+}
+
+#handwritingCanvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    touch-action: none;
+    cursor: crosshair;
+}
+
+.handwriting-reference {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin: 18px 0;
+    color: #888;
+}
+
+.handwriting-reference strong {
+    color: #c66f91;
+    font-size: 25px;
+}
+
+.handwriting-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.handwriting-actions button {
+    border: none;
+    background: #f8e8ee;
+    color: #b96686;
+    padding: 11px 17px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.handwriting-actions button:hover,
+.handwriting-speak:hover {
+    background: #e8a3bc;
+    color: white;
+}
+
+.handwriting-complete {
+    display: block;
+    width: 100%;
+    margin-top: 18px;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background: #e8a3bc;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.handwriting-complete:hover {
+    background: #d783a2;
+}
+
+@media (max-width: 600px) {
+    .handwriting-section {
+        padding: 18px 12px;
+    }
+
+    .handwriting-category {
+        gap: 8px;
+    }
+
+    .handwriting-category button {
+        font-size: 12px;
+        padding: 9px 12px;
+    }
+
+    .handwriting-canvas-wrapper {
+        height: 280px;
+    }
+
+    .handwriting-guide {
+        font-size: 190px;
+    }
+
+    .handwriting-character {
+        font-size: 55px;
+    }
+
+    .handwriting-actions button {
+        flex: 1 1 40%;
+    }
+}
+
+/* =========================
+   假名筆順動畫
+========================= */
+
+.stroke-order-section {
+    margin: 25px 0;
+    padding: 22px;
+    background: #fff8fa;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.stroke-order-section h3 {
+    color: #c66f91;
+    margin-bottom: 8px;
+}
+
+.stroke-order-section p {
+    color: #888;
+    font-size: 14px;
+}
+
+#playStrokeOrderButton {
+    margin: 15px 0;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 12px;
+    background: #e8a3bc;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+#playStrokeOrderButton:hover {
+    background: #d783a2;
+}
+
+#strokeOrderDisplay {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    min-height: 150px;
+}
+
+.stroke-order-character {
+    width: 150px;
+    height: 150px;
+}
+
+.stroke-order-character svg {
+    width: 100%;
+    height: 100%;
+}
+
+.stroke-order-error {
+    color: #c66f91;
+}

@@ -7,6 +7,10 @@ function startKanaPractice() {
     location.href = "kana-practice.html";
 }
 
+function startKanaHandwriting() {
+    location.href = "kana-handwriting.html";
+}
+
 function startVocabulary() {
     window.location.href = "vocabulary.html";
 }
