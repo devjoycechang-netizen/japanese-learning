@@ -11,6 +11,10 @@ function startKanaHandwriting() {
     location.href = "kana-handwriting.html";
 }
 
+function startKanaHandwritingQuiz() {
+    location.href = "kana-handwriting-quiz.html";
+}
+
 function startVocabulary() {
     window.location.href = "vocabulary.html";
 }

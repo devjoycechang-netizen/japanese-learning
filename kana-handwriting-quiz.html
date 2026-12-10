@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>五十音手寫測驗｜日本語學習</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>🖋️ 五十音手寫測驗</h1>
+    <p>練習假名書寫與羅馬拼音</p>
+</header>
+
+<main class="handwriting-quiz-page">
+
+    <section id="quizSetup" class="quiz-setup">
+        <h2>測驗設定</h2>
+
+        <label for="kanaType">選擇假名</label>
+        <select id="kanaType">
+            <option value="hiragana">平假名</option>
+            <option value="katakana">片假名</option>
+        </select>
+
+        <label for="kanaScope">選擇範圍</label>
+        <select id="kanaScope">
+            <option value="all">全部</option>
+            <option value="basic">基本假名</option>
+            <option value="dakuten">濁音、半濁音</option>
+            <option value="youon">拗音</option>
+        </select>
+
+        <label for="questionType">選擇題型</label>
+        <select id="questionType">
+            <option value="handwriting">看羅馬拼音，手寫假名</option>
+            <option value="romaji">看假名，輸入羅馬拼音</option>
+        </select>
+
+        <label for="questionCount">測驗題數</label>
+        <select id="questionCount">
+            <option value="10">10 題</option>
+            <option value="20">20 題</option>
+            <option value="all">全部</option>
+        </select>
+
+        <button id="startQuizButton" class="quiz-primary-button">
+            開始測驗
+        </button>
+
+        <p id="setupMessage" class="quiz-message"></p>
+    </section>
+
+    <section id="quizArea" class="quiz-area" hidden>
+
+        <div class="quiz-progress">
+            <span id="questionNumber">第 1 題</span>
+            <span id="questionTotal">共 10 題</span>
+        </div>
+
+        <div class="quiz-score">
+            <span>答對：<strong id="correctCount">0</strong></span>
+            <span>答錯：<strong id="wrongCount">0</strong></span>
+        </div>
+
+        <div class="quiz-question-card">
+
+            <p id="questionInstruction" class="quiz-instruction">
+                請寫出以下假名
+            </p>
+
+            <div id="questionPrompt" class="quiz-prompt"></div>
+
+            <div id="handwritingAnswerArea" hidden>
+                <div class="quiz-canvas-wrapper">
+                    <canvas id="quizCanvas"></canvas>
+                </div>
+
+                <div class="quiz-button-group">
+                    <button id="clearCanvasButton">清除重寫</button>
+                    <button id="showAnswerButton">顯示答案</button>
+                </div>
+
+                <div id="answerReveal" class="answer-reveal" hidden>
+                    <p>正確答案</p>
+                    <strong id="correctAnswer"></strong>
+
+                    <div class="quiz-button-group">
+                        <button id="markCorrectButton" class="quiz-correct-button">
+                            ✓ 我寫對了
+                        </button>
+                        <button id="markWrongButton" class="quiz-wrong-button">
+                            ✗ 我寫錯了
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="romajiAnswerArea" hidden>
+                <input
+                    type="text"
+                    id="romajiInput"
+                    placeholder="請輸入羅馬拼音，例如 ka"
+                    autocomplete="off"
+                    autocapitalize="off"
+                >
+
+                <button id="checkRomajiButton" class="quiz-primary-button">
+                    確認答案
+                </button>
+
+                <p id="romajiFeedback" class="quiz-feedback"></p>
+
+                <button id="nextRomajiButton" hidden>
+                    下一題
+                </button>
+            </div>
+
+        </div>
+
+        <button id="quitQuizButton" class="quiz-back-button">
+            結束測驗
+        </button>
+
+    </section>
+
+    <section id="quizResult" class="quiz-result" hidden>
+        <h2>🎉 測驗完成！</h2>
+
+        <div class="result-summary">
+            <p>總題數：<strong id="resultTotal">0</strong></p>
+            <p>答對：<strong id="resultCorrect">0</strong></p>
+            <p>答錯：<strong id="resultWrong">0</strong></p>
+            <p>正確率：<strong id="resultRate">0%</strong></p>
+        </div>
+
+        <div id="wrongQuestionList" class="wrong-question-list"></div>
+
+        <button id="retryQuizButton" class="quiz-primary-button">
+            再測驗一次
+        </button>
+
+        <button id="backSetupButton" class="quiz-back-button">
+            返回測驗設定
+        </button>
+    </section>
+
+    <div class="back-home">
+        <button onclick="location.href='kana-handwriting.html'">
+              ← 返回五十音手寫練習
+        </button>
+    </div>   
+        
+</main>
+
+<script src="js/kana-handwriting-quiz.js"></script>
+</body>
+</html>

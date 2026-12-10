@@ -2197,3 +2197,274 @@ body {
 .stroke-order-error {
     color: #c66f91;
 }
+
+/* ==============================
+   五十音手寫測驗
+============================== */
+
+.handwriting-quiz-page {
+    width: 90%;
+    max-width: 680px;
+    margin: 30px auto;
+}
+
+.quiz-setup,
+.quiz-area,
+.quiz-result {
+    background: #fff;
+    padding: 28px;
+    border-radius: 18px;
+    box-shadow: 0 4px 18px rgba(180, 120, 150, 0.12);
+    margin-bottom: 25px;
+}
+
+.quiz-setup h2,
+.quiz-result h2 {
+    text-align: center;
+    color: #bd7898;
+    margin-bottom: 25px;
+}
+
+.quiz-setup label {
+    display: block;
+    margin: 18px 0 8px;
+    font-weight: bold;
+    color: #666;
+}
+
+.quiz-setup select,
+#romajiInput {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ead6e0;
+    border-radius: 10px;
+    background: #fffafd;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.quiz-primary-button,
+.quiz-back-button,
+.quiz-button-group button,
+#nextRomajiButton {
+    border: none;
+    border-radius: 12px;
+    padding: 12px 20px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+.quiz-primary-button {
+    display: block;
+    width: 100%;
+    margin-top: 25px;
+    background: #d88eae;
+    color: white;
+}
+
+.quiz-primary-button:hover {
+    background: #c7789b;
+}
+
+.quiz-primary-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.quiz-back-button {
+    display: block;
+    width: 100%;
+    margin-top: 15px;
+    background: #f5edf1;
+    color: #90677a;
+}
+
+.quiz-progress,
+.quiz-score {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 15px;
+    color: #8e6b7b;
+}
+
+.quiz-score {
+    background: #fff4f8;
+    padding: 12px 16px;
+    border-radius: 10px;
+}
+
+.quiz-question-card {
+    text-align: center;
+    padding: 22px 12px;
+}
+
+.quiz-instruction {
+    color: #888;
+    margin-bottom: 15px;
+}
+
+.quiz-prompt {
+    font-size: 48px;
+    font-weight: bold;
+    color: #bd7898;
+    margin: 20px 0 28px;
+}
+
+.quiz-canvas-wrapper {
+    width: 100%;
+    height: 230px;
+    border: 2px dashed #e4bdce;
+    border-radius: 14px;
+    background-color: #fffafd;
+    overflow: hidden;
+    touch-action: none;
+}
+
+#quizCanvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+    touch-action: none;
+}
+
+.quiz-button-group {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.quiz-button-group button {
+    background: #f5edf1;
+    color: #90677a;
+}
+
+.answer-reveal {
+    margin-top: 22px;
+    padding: 18px;
+    background: #fff4f8;
+    border-radius: 14px;
+}
+
+.answer-reveal p {
+    color: #888;
+}
+
+.answer-reveal strong {
+    display: block;
+    font-size: 52px;
+    color: #bd7898;
+    margin: 10px 0;
+}
+
+.quiz-correct-button {
+    background: #e4f4e8 !important;
+    color: #47875a !important;
+}
+
+.quiz-wrong-button {
+    background: #fff0ef !important;
+    color: #c56b68 !important;
+}
+
+#romajiInput {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.quiz-feedback {
+    min-height: 28px;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+.quiz-feedback.correct {
+    color: #4b9a65;
+}
+
+.quiz-feedback.incorrect {
+    color: #d16d6d;
+}
+
+#nextRomajiButton {
+    background: #d88eae;
+    color: white;
+}
+
+.quiz-result {
+    text-align: center;
+}
+
+.result-summary {
+    background: #fff4f8;
+    border-radius: 14px;
+    padding: 15px;
+    margin: 20px 0;
+    line-height: 1.8;
+}
+
+.wrong-question-list {
+    margin: 22px 0;
+    text-align: left;
+}
+
+.wrong-question-list h3 {
+    color: #bd7898;
+}
+
+.wrong-question-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+    gap: 10px;
+}
+
+.wrong-question-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    background: #fff4f8;
+    border-radius: 10px;
+}
+
+.wrong-question-item strong {
+    font-size: 24px;
+    color: #bd7898;
+}
+
+.quiz-message {
+    text-align: center;
+    color: #c56b68;
+    margin-top: 15px;
+}
+
+.quiz-home-link {
+    display: block;
+    text-align: center;
+    color: #bd7898;
+    text-decoration: none;
+    margin: 25px 0;
+}
+
+@media (max-width: 600px) {
+    .handwriting-quiz-page {
+        width: 92%;
+    }
+
+    .quiz-setup,
+    .quiz-area,
+    .quiz-result {
+        padding: 20px 16px;
+    }
+
+    .quiz-prompt {
+        font-size: 42px;
+    }
+
+    .quiz-canvas-wrapper {
+        height: 210px;
+    }
+}
